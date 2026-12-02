@@ -68,9 +68,11 @@ async function fetchAndParsePage(categoryKey, url) {
 }
 
 // ---------- Telegram ----------
+// Restituisce true se tutto il messaggio è stato inviato
 async function sendTelegram(text) {
   const token = process.env.TG_BOT_TOKEN, chat = process.env.TG_CHAT_ID;
-  if (!token || !chat) { console.log('ℹ️ TG_BOT_TOKEN / TG_CHAT_ID non impostati: messaggio non inviato.\n' + text); return; }
+  if (!token || !chat) { console.log('ℹ️ TG_BOT_TOKEN / TG_CHAT_ID non impostati: messaggio non inviato.\n' + text); return false; }
+  let sent = true;
   // Telegram accetta al massimo 4096 caratteri per messaggio
   for (let i = 0; i < text.length; i += 3900) {
     try {
@@ -79,11 +81,13 @@ async function sendTelegram(text) {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ chat_id: chat, text: text.slice(i, i + 3900), disable_web_page_preview: true })
       });
-      if (!r.ok) console.warn('⚠️ Telegram:', r.status, await r.text());
+      if (!r.ok) { sent = false; console.warn('⚠️ Telegram:', r.status, await r.text()); }
     } catch (e) {
+      sent = false;
       console.warn('⚠️ Telegram non raggiungibile:', e.message);
     }
   }
+  return sent;
 }
 
 const fmtDate = iso => iso.split('-').reverse().slice(0, 2).join('/');   // 2026-12-02 → 02/12
@@ -162,8 +166,10 @@ async function scrapeAndCalculate() {
     console.error('❌ Nessun biglietto estratto da nessuna pagina!');
     const detail = Object.keys(TARGET_PAGES)
       .map(k => `• ${PAGE_LABELS[k] || k}: ${errors[k] ? 'errore ' + errors[k] : 'nessun biglietto'}`).join('\n');
-    await sendTelegram(`🎟️ Tikez – ${fmtDate(todayStr)}\n❌ Nessun biglietto letto da nessuna pagina (biglietti non in vendita o pagine cambiate). Storico non aggiornato.\n\n${detail}`);
-    process.exit(1);
+    const sent = await sendTelegram(`🎟️ Tikez – ${fmtDate(todayStr)}\n❌ Nessun biglietto letto da nessuna pagina (biglietti non in vendita o pagine cambiate). Storico non aggiornato.\n\n${detail}`);
+    // Avviso già arrivato su Telegram: niente errore in GitHub (evita la doppia notifica).
+    // Se Telegram non funziona, l'errore resta, così ce ne si accorge comunque.
+    process.exit(sent ? 0 : 1);
   }
 
   // Carica storico precedente

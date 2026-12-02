@@ -26,6 +26,9 @@ jobs:
         run: npm install cheerio
 
       - name: Run Tikez scraper script
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
         run: node .github/workflows/scripts/scrape-tikez.mjs
 
       - name: Commit and push stock history

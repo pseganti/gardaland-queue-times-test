@@ -11,6 +11,19 @@ const TARGET_PAGES = {
   gardaland_legoland: 'https://www.tikez.it/ticket/20250529133105-legoland-gardaland/20260701122234-gardaland-legoland'
 };
 
+// Nomi leggibili per il messaggio Telegram
+const PAGE_LABELS = {
+  gardaland: 'Gardaland 1 giorno',
+  caneva_movieland_2parchi: 'Caneva + Movieland (2 parchi)',
+  gardaland_legoland_sealife: 'Gardaland + Legoland + Sea Life',
+  movieland: 'Movieland',
+  caneva_aquapark: 'Caneva Aquapark',
+  gardaland_legoland: 'Gardaland + Legoland'
+};
+
+// Sotto questa disponibilità il messaggio segnala "pochi posti"
+const LOW_STOCK = 5;
+
 const HISTORY_FILE = 'tikez-stock-history.json';
 const HEADERS = {
   'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
@@ -47,11 +60,82 @@ async function fetchAndParsePage(categoryKey, url) {
       }
     });
 
-    return { categoryKey, tickets };
+    return { categoryKey, tickets, error: null };
   } catch (error) {
     console.error(`⚠️ Errore su ${categoryKey} (${url}):`, error.message);
-    return { categoryKey, tickets: {} };
+    return { categoryKey, tickets: {}, error: error.message };
   }
+}
+
+// ---------- Telegram ----------
+async function sendTelegram(text) {
+  const token = process.env.TG_BOT_TOKEN, chat = process.env.TG_CHAT_ID;
+  if (!token || !chat) { console.log('ℹ️ TG_BOT_TOKEN / TG_CHAT_ID non impostati: messaggio non inviato.\n' + text); return; }
+  // Telegram accetta al massimo 4096 caratteri per messaggio
+  for (let i = 0; i < text.length; i += 3900) {
+    try {
+      const r = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ chat_id: chat, text: text.slice(i, i + 3900), disable_web_page_preview: true })
+      });
+      if (!r.ok) console.warn('⚠️ Telegram:', r.status, await r.text());
+    } catch (e) {
+      console.warn('⚠️ Telegram non raggiungibile:', e.message);
+    }
+  }
+}
+
+const fmtDate = iso => iso.split('-').reverse().slice(0, 2).join('/');   // 2026-12-02 → 02/12
+
+// Messaggio con vendite, ricariche e disponibilità (niente incassi: restano nella pagina admin)
+function buildMessage(todayStr, lastDate, current, prevCategories, errors) {
+  const lines = [];
+  const gap = lastDate ? Math.round((Date.parse(todayStr) - Date.parse(lastDate)) / 86400000) : 0;
+  lines.push(`🎟️ Tikez – ${fmtDate(todayStr)}`);
+  if (!lastDate) lines.push('(prima lettura: vendite calcolate da domani)');
+  else if (gap > 1) lines.push(`(vendite calcolate dall'ultima lettura del ${fmtDate(lastDate)})`);
+
+  let totalSold = 0;
+  const problems = [];
+
+  for (const key of Object.keys(TARGET_PAGES)) {
+    const label = PAGE_LABELS[key] || key;
+    const tickets = current.categories[key] || {};
+    const prevTickets = prevCategories?.[key] || {};
+    const names = Object.keys(tickets);
+
+    if (!names.length) {
+      problems.push(errors[key]
+        ? `❌ ${label}: pagina non letta (${errors[key]})`
+        : `❌ ${label}: nessun biglietto letto (non in vendita o pagina cambiata)`);
+      continue;
+    }
+
+    lines.push('', label);
+    for (const name of names) {
+      const t = tickets[name];
+      const prevAvail = prevTickets[name]?.available;
+      const parts = [];
+      if (prevAvail === undefined) parts.push('nuovo');
+      else if (t.available > prevAvail) parts.push(`ricaricati +${t.available - prevAvail}`);
+      else parts.push(`venduti ${t.soldToday}`);
+      parts.push(`disponibili ${t.available}`);
+      let flag = '';
+      if (t.available === 0) flag = ' ⛔ esaurito';
+      else if (t.available <= LOW_STOCK) flag = ' ⚠️ pochi';
+      lines.push(`  ${name}: ${parts.join(' · ')}${flag}`);
+      totalSold += t.soldToday || 0;
+    }
+    // biglietti che c'erano all'ultima lettura e ora non compaiono più
+    for (const gone of Object.keys(prevTickets).filter(n => !(n in tickets))) {
+      lines.push(`  ${gone}: non più in pagina (prima ${prevTickets[gone].available})`);
+    }
+  }
+
+  lines.push('', `Totale venduti: ${totalSold}`);
+  if (problems.length) lines.push('', ...problems);
+  return lines.join('\n');
 }
 
 async function scrapeAndCalculate() {
@@ -67,13 +151,18 @@ async function scrapeAndCalculate() {
   );
 
   let totalTicketsFound = 0;
-  for (const { categoryKey, tickets } of results) {
+  const errors = {};
+  for (const { categoryKey, tickets, error } of results) {
     currentData.categories[categoryKey] = tickets;
     totalTicketsFound += Object.keys(tickets).length;
+    if (error) errors[categoryKey] = error;
   }
 
   if (totalTicketsFound === 0) {
     console.error('❌ Nessun biglietto estratto da nessuna pagina!');
+    const detail = Object.keys(TARGET_PAGES)
+      .map(k => `• ${PAGE_LABELS[k] || k}: ${errors[k] ? 'errore ' + errors[k] : 'nessun biglietto'}`).join('\n');
+    await sendTelegram(`🎟️ Tikez – ${fmtDate(todayStr)}\n❌ Nessun biglietto letto da nessuna pagina (biglietti non in vendita o pagine cambiate). Storico non aggiornato.\n\n${detail}`);
     process.exit(1);
   }
 
@@ -89,11 +178,10 @@ async function scrapeAndCalculate() {
 
   const dates = Object.keys(history).filter(d => d !== todayStr).sort();
   const lastDate = dates[dates.length - 1];
+  const prevCategories = lastDate ? history[lastDate]?.categories : null;
 
   // Calcolo vendite giornaliere per ogni categoria e tipologia di biglietto
-  if (lastDate && history[lastDate]?.categories) {
-    const prevCategories = history[lastDate].categories;
-
+  if (prevCategories) {
     for (const [catKey, tickets] of Object.entries(currentData.categories)) {
       const prevTickets = prevCategories[catKey] || {};
 
@@ -117,6 +205,9 @@ async function scrapeAndCalculate() {
 
   console.log(`✅ Scraping completato con successo per il ${todayStr}!`);
   console.dir(currentData.categories, { depth: null });
+
+  // Messaggio Telegram del giorno
+  await sendTelegram(buildMessage(todayStr, lastDate, currentData, prevCategories, errors));
 }
 
 scrapeAndCalculate();

@@ -1,10 +1,10 @@
 {
   "2026-12-05": {
-    "updatedAt": "2026-12-01T20:16:21.298Z",
+    "updatedAt": "2026-12-03T01:24:25.691Z",
     "performanceAk": "GDL.EVN67.PRF1043",
     "availability": {
       "level": "HIGH",
-      "available": 987,
+      "available": 983,
       "total": 1000,
       "generalAdmission": false
     },
@@ -205,7 +205,7 @@
     }
   },
   "2026-12-06": {
-    "updatedAt": "2026-12-01T20:16:23.459Z",
+    "updatedAt": "2026-12-03T01:24:29.486Z",
     "performanceAk": "GDL.EVN67.PRF1044",
     "availability": {
       "level": "HIGH",
@@ -410,11 +410,11 @@
     }
   },
   "2026-12-07": {
-    "updatedAt": "2026-12-01T20:16:25.811Z",
+    "updatedAt": "2026-12-03T01:24:31.743Z",
     "performanceAk": "GDL.EVN67.PRF1045",
     "availability": {
       "level": "HIGH",
-      "available": 947,
+      "available": 945,
       "total": 1000,
       "generalAdmission": false
     },
@@ -615,7 +615,7 @@
     }
   },
   "2026-12-08": {
-    "updatedAt": "2026-12-01T20:16:27.998Z",
+    "updatedAt": "2026-12-03T01:24:36.786Z",
     "performanceAk": "GDL.EVN67.PRF1046",
     "availability": {
       "level": "HIGH",

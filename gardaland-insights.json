@@ -1,21 +1,6 @@
 {
-  "generatedAt": "2026-12-01T22:04:57.006Z",
+  "generatedAt": "2026-12-04T04:54:11.154Z",
   "crowdForecast": [
-    {
-      "date": "2026-12-01",
-      "label": "martedì 1 dicembre",
-      "status": "closed_or_unknown"
-    },
-    {
-      "date": "2026-12-02",
-      "label": "mercoledì 2 dicembre",
-      "status": "closed_or_unknown"
-    },
-    {
-      "date": "2026-12-03",
-      "label": "giovedì 3 dicembre",
-      "status": "closed_or_unknown"
-    },
     {
       "date": "2026-12-04",
       "label": "venerdì 4 dicembre",
@@ -24,6 +9,21 @@
     {
       "date": "2026-12-05",
       "label": "sabato 5 dicembre",
+      "status": "closed_or_unknown"
+    },
+    {
+      "date": "2026-12-06",
+      "label": "domenica 6 dicembre",
+      "status": "closed_or_unknown"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "lunedì 7 dicembre",
+      "status": "closed_or_unknown"
+    },
+    {
+      "date": "2026-12-08",
+      "label": "martedì 8 dicembre",
       "status": "closed_or_unknown"
     }
   ],

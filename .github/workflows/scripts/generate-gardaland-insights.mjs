@@ -6,14 +6,17 @@
 //
 // Uso: node scripts/generate-gardaland-insights.mjs
 //
-// Dati letti via HTTP da paolotickets.netlify.app (stesso pattern del
-// wait-times-scraper: opening-hours.json e gardaland-calendar-export.json
-// vivono nel sito principale, non in questo repo)
+// Dati: opening-hours.json e gardaland-calendar-export.json di QUESTO repo
+// (aggiornati ogni notte da update-opening-hours e update-gardaland-calendar),
+// uniti alla copia pubblicata su gardaparks.it per i mesi che qui mancano.
+// Il repo vince sui mesi in comune (stessa regola di data-sources.js del sito).
+// (04/12/2026: prima si leggeva solo la copia del sito, ferma a marzo 2026,
+// e da dicembre la tabella diceva sempre "parco chiuso o dato non disponibile")
 // Output:
 //   - gardaland-insights.json
 // ============================================
 
-import { writeFile } from 'node:fs/promises';
+import { writeFile, readFile } from 'node:fs/promises';
 
 const GARDALAND_LAT = 45.4297;
 const GARDALAND_LON = 10.7203;
@@ -65,6 +68,23 @@ async function fetchWeather() {
   return byDate;
 }
 
+async function readJsonLocal(path) {
+  try {
+    return JSON.parse(await readFile(path, 'utf-8'));
+  } catch (err) {
+    console.warn(`⚠️  ${path} non leggibile: ${err.message}`);
+    return {};
+  }
+}
+
+// mesi della copia del sito + mesi del repo (il repo vince)
+function mergeCalendars(site, repo) {
+  return {
+    metadata: repo?.metadata || site?.metadata || {},
+    months: { ...(site?.months || {}), ...(repo?.months || {}) }
+  };
+}
+
 function weatherScore(day) {
   if (!day) return 0;
   if (day.precipProb >= 60) return 0;
@@ -81,7 +101,8 @@ function getGardalandDayData(dateStr, gardalandCalendar) {
   const monthKey = dateStr.substring(0, 7);
   const monthData = gardalandCalendar?.months?.[monthKey];
   if (!monthData?.days) return null;
-  return monthData.days.find(d => d.date === dateStr) || null;
+  const day = monthData.days.find(d => d.date === dateStr) || null;
+  return day && day.closed ? null : day;   // giorno segnato chiuso dallo scraper
 }
 
 function buildBestDays(gardalandCalendar, weatherByDate) {
@@ -148,11 +169,13 @@ function buildCrowdForecast(gardalandCalendar, weatherByDate) {
 }
 
 async function main() {
-  const [openingHours, gardalandCalendar, weatherByDate] = await Promise.all([
-    fetchJsonSafe(`${MAIN_SITE_BASE}/opening-hours.json`),
+  const [siteCalendar, repoCalendar, weatherByDate] = await Promise.all([
     fetchJsonSafe(`${MAIN_SITE_BASE}/gardaland-calendar-export.json`),
-    fetchWeather()
+    readJsonLocal('gardaland-calendar-export.json'),
+    fetchWeather().catch(err => { console.warn(`⚠️  Meteo non disponibile: ${err.message}`); return {}; })
   ]);
+  const gardalandCalendar = mergeCalendars(siteCalendar, repoCalendar);
+  console.log('📅 Mesi del calendario:', Object.keys(gardalandCalendar.months).sort().join(', '));
 
   const output = {
     generatedAt: new Date().toISOString(),

@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-05",
+  "scrapedAt": "2026-12-05T10:07:06.729Z",
+  "source": "https://www.gardaland.it/esplora-gardaland/gardaland-park/show/",
+  "event": "Magic Winter",
+  "period": {
+    "from": "2026-12-05",
+    "to": "2027-01-06"
+  },
+  "inPeriod": true,
+  "shows": [
+    {
+      "slug": "benvenuti-nella-favola-del-natale-ingresso",
+      "name": "Benvenuti nella Favola del Natale",
+      "place": "Ingresso",
+      "durationMinutes": 5,
+      "times": [
+        "10:25"
+      ],
+      "timesLine": "10:25",
+      "notes": [],
+      "url": "https://www.gardaland.it/esplora-gardaland/gardaland-park/show/benvenuti-nella-favola-del-natale/"
+    },
+    {
+      "slug": "fantastico-natale-the-christmas-tv-special-gardaland-theatre",
+      "name": "FANTASTICO NATALE - The Christmas TV Special",
+      "place": "Gardaland Theatre",
+      "durationMinutes": 25,
+      "times": [
+        "14:30"
+      ],
+      "timesLine": "14:30, 16:30*",
+      "notes": [
+        "*Orario non disponibile nei giorni 5/6/7/8 dicembre."
+      ],
+      "url": "https://www.gardaland.it/esplora-gardaland/gardaland-park/show/fantastico-natale-the-christmas-tv-special/"
+    },
+    {
+      "slug": "la-fabbrica-dei-desideri-teatro-della-fantasia",
+      "name": "La fabbrica dei desideri",
+      "place": "Teatro della Fantasia",
+      "durationMinutes": 10,
+      "times": [
+        "11:30",
+        "15:30",
+        "17:15"
+      ],
+      "timesLine": "11:30, 15:30, 17:15",
+      "notes": [],
+      "url": "https://www.gardaland.it/esplora-gardaland/gardaland-park/show/la-fabbrica-dei-desideri/"
+    },
+    {
+      "slug": "zampogne-d-inverno-buffalo-stage",
+      "name": "Zampogne d'inverno",
+      "place": "Buffalo Stage",
+      "durationMinutes": 10,
+      "times": [
+        "13:00"
+      ],
+      "timesLine": "13:00",
+      "notes": [],
+      "url": "https://www.gardaland.it/esplora-gardaland/gardaland-park/show/zampogne-d-inverno/"
+    },
+    {
+      "slug": "prezzemolo-meet-and-greet-piazza-camelot-banca-del-west",
+      "name": "Prezzemolo Meet&Greet",
+      "place": "Piazza Camelot - Banca del West",
+      "durationMinutes": 25,
+      "times": [
+        "10:30",
+        "13:15",
+        "17:00"
+      ],
+      "timesLine": "10:30, 13:15, 17:00",
+      "notes": [],
+      "url": "https://www.gardaland.it/esplora-gardaland/gardaland-park/show/prezzemolo-meetgreet/"
+    },
+    {
+      "slug": "animal-treasure-island-meet-and-greet-animal-treasure-island",
+      "name": "Animal Treasure Island Meet&Greet",
+      "place": "Animal Treasure Island",
+      "durationMinutes": 20,
+      "times": [
+        "12:00",
+        "15:00"
+      ],
+      "timesLine": "12:00, 15:00",
+      "notes": [],
+      "url": "https://www.gardaland.it/esplora-gardaland/gardaland-park/show/animal-treasure-island-meetgreet/"
+    },
+    {
+      "slug": "peppa-pig-meet-and-greet-casa-di-peppa-pig",
+      "name": "Peppa Pig Meet&Greet",
+      "place": "Casa di Peppa Pig",
+      "durationMinutes": 30,
+      "times": [
+        "10:30",
+        "11:30",
+        "12:30",
+        "16:30",
+        "17:30"
+      ],
+      "timesLine": "10:30, 11:30, 12:30, 16:30, 17:30",
+      "notes": [],
+      "url": "https://www.gardaland.it/esplora-gardaland/gardaland-park/show/peppa-pig-meetgreet/"
+    }
+  ]
+}

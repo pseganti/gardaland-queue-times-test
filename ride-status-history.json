@@ -58,10 +58,16 @@
         "open": [
           "oblivion-the-black-hole"
         ]
+      },
+      {
+        "t": "11:50",
+        "open": [
+          "oblivion-the-black-hole"
+        ]
       }
     ]
   },
-  "updatedAt": "2026-12-05T10:40:43Z",
+  "updatedAt": "2026-12-05T10:50:42Z",
   "source": "queue-times.com",
   "names": {
     "blue-tornado": "Blue Tornado",

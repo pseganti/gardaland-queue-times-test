@@ -152,7 +152,7 @@ jobs:
           def findRide(n): first($api[0].lands[].rides[] | select(.name == n)) // null;
           def rideObj(n):
             findRide(n) as $r |
-            if $r then { wait_time: $r.wait_time, is_open: $r.is_open }
+            if $r then { wait_time: $r.wait_time, is_open: $r.is_open, last_updated: $r.last_updated }
             else { wait_time: null, is_open: false }
             end;
 

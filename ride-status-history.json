@@ -870,10 +870,38 @@
           "rocket-factory",
           "transgardaland-express"
         ]
+      },
+      {
+        "t": "17:20",
+        "open": [
+          "blue-tornado",
+          "raptor",
+          "shaman",
+          "space-vertigo",
+          "magic-house",
+          "jumanji-the-adventure",
+          "mammut",
+          "cinema-4d-experience-prezzemolo-e-l-enigma-svelato",
+          "animal-treasure-island",
+          "dragon-rush",
+          "wolf-legend",
+          "volaplano",
+          "baby-pilota",
+          "baby-tour",
+          "doremifarm",
+          "funny-express",
+          "giostra-cavalli",
+          "l-albero-di-prezzemolo",
+          "peppa-pig-land-il-trenino-di-nonno-pig",
+          "peppa-pig-land-l-isola-dei-pirati",
+          "peppa-pig-land-la-mongolfiera-di-peppa-pig",
+          "rocket-factory",
+          "transgardaland-express"
+        ]
       }
     ]
   },
-  "updatedAt": "2026-12-05T16:10:42Z",
+  "updatedAt": "2026-12-05T16:20:40Z",
   "source": "queue-times.com",
   "names": {
     "blue-tornado": "Blue Tornado",

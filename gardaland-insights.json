@@ -1,11 +1,6 @@
 {
-  "generatedAt": "2026-12-04T16:57:16.001Z",
+  "generatedAt": "2026-12-05T12:48:13.071Z",
   "crowdForecast": [
-    {
-      "date": "2026-12-04",
-      "label": "venerdì 4 dicembre",
-      "status": "closed_or_unknown"
-    },
     {
       "date": "2026-12-05",
       "label": "sabato 5 dicembre",
@@ -33,6 +28,11 @@
       "hours": "10:30-18:00",
       "crowdLevel": "31%",
       "advice": "express_probably_unnecessary"
+    },
+    {
+      "date": "2026-12-09",
+      "label": "mercoledì 9 dicembre",
+      "status": "closed_or_unknown"
     }
   ],
   "bestDays": [
@@ -42,9 +42,9 @@
       "hours": "10:30-18:00",
       "crowdLevel": "2%",
       "weather": {
-        "tempMax": 7.1,
+        "tempMax": 7.5,
         "precipProb": 0,
-        "weatherCode": 2
+        "weatherCode": 3
       }
     },
     {
@@ -53,9 +53,9 @@
       "hours": "10:30-18:00",
       "crowdLevel": "5%",
       "weather": {
-        "tempMax": 9.9,
+        "tempMax": 10.4,
         "precipProb": 0,
-        "weatherCode": 1
+        "weatherCode": 3
       }
     },
     {
@@ -64,8 +64,8 @@
       "hours": "10:30-18:00",
       "crowdLevel": "14%",
       "weather": {
-        "tempMax": 5.4,
-        "precipProb": 4,
+        "tempMax": 6.7,
+        "precipProb": 6,
         "weatherCode": 45
       }
     }

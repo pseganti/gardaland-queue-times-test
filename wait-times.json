@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-05T09:30:54Z",
-  "lastUpdate": "10:30",
+  "timestamp": "2026-12-05T09:40:42Z",
+  "lastUpdate": "10:40",
   "source": "queue-times.com",
   "status": "active",
   "rides": {
@@ -12,7 +12,7 @@
     "oblivion-the-black-hole": {
       "name": "Oblivion The Black Hole",
       "wait_time": 0,
-      "is_open": false
+      "is_open": true
     },
     "raptor": {
       "name": "Raptor",

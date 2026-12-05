@@ -1,0 +1,50 @@
+{
+  "days": {
+    "2026-12-05": [
+      {
+        "t": "10:30",
+        "open": []
+      }
+    ]
+  },
+  "updatedAt": "2026-12-05T09:30:54Z",
+  "source": "queue-times.com",
+  "names": {
+    "blue-tornado": "Blue Tornado",
+    "oblivion-the-black-hole": "Oblivion The Black Hole",
+    "raptor": "Raptor",
+    "shaman": "Shaman",
+    "space-vertigo": "Space Vertigo",
+    "magic-house": "Magic House",
+    "fuga-da-atlantide": "Fuga da Atlantide",
+    "colorado-boat": "Colorado Boat",
+    "jumanji-the-adventure": "Jumanji - The Adventure",
+    "jumanji-the-labyrinth": "Jumanji The Labyrinth",
+    "jungle-rapids": "Jungle Rapids",
+    "mammut": "Mammut",
+    "cinema-4d-experience-prezzemolo-e-l-enigma-svelato": "Cinema 4D Experience: Prezzemolo e l'Enigma Svelato",
+    "animal-treasure-island": "Animal Treasure Island",
+    "dragon-rush": "Dragon Rush",
+    "wolf-legend": "Wolf Legend",
+    "ortobruco-tour": "Ortobruco Tour",
+    "volaplano": "Volaplano",
+    "peter-pan": "Peter Pan",
+    "baby-pilota": "Baby Pilota",
+    "baby-tour": "Baby Tour",
+    "doremifarm": "Doremifarm",
+    "flying-island": "Flying Island",
+    "funny-express": "Funny Express",
+    "giostra-cavalli": "Giostra Cavalli",
+    "l-albero-di-prezzemolo": "L'Albero di Prezzemolo",
+    "monorotaia": "Monorotaia",
+    "peppa-pig-land-il-trenino-di-nonno-pig": "Peppa Pig Land - Il Trenino di Nonno Pig",
+    "peppa-pig-land-l-isola-dei-pirati": "Peppa Pig Land - L'isola dei Pirati",
+    "peppa-pig-land-la-casa-di-peppa-pig": "Peppa Pig Land - La Casa di Peppa Pig",
+    "peppa-pig-land-la-mongolfiera-di-peppa-pig": "Peppa Pig Land - La Mongolfiera di Peppa Pig",
+    "prezzemolo-land": "Prezzemolo Land",
+    "prezzemolo-magic-village": "Prezzemolo Magic Village",
+    "rocket-factory": "Rocket Factory",
+    "superbaby": "Superbaby",
+    "transgardaland-express": "Transgardaland Express"
+  }
+}

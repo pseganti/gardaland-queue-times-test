@@ -991,10 +991,17 @@
       {
         "t": "10:30",
         "open": []
+      },
+      {
+        "t": "10:40",
+        "open": [
+          "volaplano",
+          "rocket-factory"
+        ]
       }
     ]
   },
-  "updatedAt": "2026-12-06T09:30:51Z",
+  "updatedAt": "2026-12-06T09:40:45Z",
   "source": "queue-times.com",
   "names": {
     "blue-tornado": "Blue Tornado",

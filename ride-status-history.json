@@ -986,9 +986,15 @@
           "transgardaland-express"
         ]
       }
+    ],
+    "2026-12-06": [
+      {
+        "t": "10:30",
+        "open": []
+      }
     ]
   },
-  "updatedAt": "2026-12-05T16:50:42Z",
+  "updatedAt": "2026-12-06T09:30:51Z",
   "source": "queue-times.com",
   "names": {
     "blue-tornado": "Blue Tornado",

@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-06T12:30:54Z",
-  "lastUpdate": "13:30",
+  "timestamp": "2026-12-06T12:40:39Z",
+  "lastUpdate": "13:40",
   "source": "queue-times.com",
   "status": "active",
   "rides": {
@@ -8,37 +8,37 @@
       "name": "Blue Tornado",
       "wait_time": 10,
       "is_open": true,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "oblivion-the-black-hole": {
       "name": "Oblivion The Black Hole",
       "wait_time": 0,
       "is_open": true,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "raptor": {
       "name": "Raptor",
       "wait_time": 0,
       "is_open": true,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "shaman": {
       "name": "Shaman",
       "wait_time": 20,
       "is_open": true,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "space-vertigo": {
       "name": "Space Vertigo",
       "wait_time": 5,
       "is_open": true,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "magic-house": {
       "name": "Magic House",
-      "wait_time": 5,
+      "wait_time": 10,
       "is_open": true,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "fuga-da-atlantide": {
       "name": "Fuga da Atlantide",
@@ -55,7 +55,7 @@
       "name": "Jumanji - The Adventure",
       "wait_time": 35,
       "is_open": true,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "jumanji-the-labyrinth": {
       "name": "Jumanji The Labyrinth",
@@ -73,31 +73,31 @@
       "name": "Mammut",
       "wait_time": 20,
       "is_open": true,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "cinema-4d-experience-prezzemolo-e-l-enigma-svelato": {
       "name": "Cinema 4D Experience: Prezzemolo e l'Enigma Svelato",
       "wait_time": 10,
       "is_open": true,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "animal-treasure-island": {
       "name": "Animal Treasure Island",
       "wait_time": 0,
       "is_open": true,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "dragon-rush": {
       "name": "Dragon Rush",
       "wait_time": 25,
       "is_open": true,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "wolf-legend": {
       "name": "Wolf Legend",
       "wait_time": 20,
       "is_open": true,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "ortobruco-tour": {
       "name": "Ortobruco Tour",
@@ -109,7 +109,7 @@
       "name": "Volaplano",
       "wait_time": 25,
       "is_open": true,
-      "last_updated": "2026-12-06T12:25:01.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "peter-pan": {
       "name": "Peter Pan",
@@ -121,19 +121,19 @@
       "name": "Baby Pilota",
       "wait_time": 5,
       "is_open": true,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "baby-tour": {
       "name": "Baby Tour",
       "wait_time": 5,
       "is_open": true,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "doremifarm": {
       "name": "Doremifarm",
-      "wait_time": 10,
+      "wait_time": 5,
       "is_open": true,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "flying-island": {
       "name": "Flying Island",
@@ -145,19 +145,19 @@
       "name": "Funny Express",
       "wait_time": 5,
       "is_open": true,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "giostra-cavalli": {
       "name": "Giostra Cavalli",
       "wait_time": 5,
       "is_open": true,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "l-albero-di-prezzemolo": {
       "name": "L'Albero di Prezzemolo",
       "wait_time": 5,
       "is_open": true,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "monorotaia": {
       "name": "Monorotaia",
@@ -169,25 +169,25 @@
       "name": "Peppa Pig Land - Il Trenino di Nonno Pig",
       "wait_time": 5,
       "is_open": true,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "peppa-pig-land-l-isola-dei-pirati": {
       "name": "Peppa Pig Land - L'isola dei Pirati",
-      "wait_time": 10,
+      "wait_time": 5,
       "is_open": true,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "peppa-pig-land-la-casa-di-peppa-pig": {
       "name": "Peppa Pig Land - La Casa di Peppa Pig",
       "wait_time": 0,
       "is_open": false,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "peppa-pig-land-la-mongolfiera-di-peppa-pig": {
       "name": "Peppa Pig Land - La Mongolfiera di Peppa Pig",
       "wait_time": 5,
       "is_open": true,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "prezzemolo-land": {
       "name": "Prezzemolo Land",
@@ -199,13 +199,13 @@
       "name": "Prezzemolo Magic Village",
       "wait_time": 0,
       "is_open": false,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "rocket-factory": {
       "name": "Rocket Factory",
       "wait_time": 0,
       "is_open": true,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     },
     "superbaby": {
       "name": "Superbaby",
@@ -217,7 +217,7 @@
       "name": "Transgardaland Express",
       "wait_time": 5,
       "is_open": true,
-      "last_updated": "2026-12-06T12:30:02.000Z"
+      "last_updated": "2026-12-06T12:35:13.000Z"
     }
   }
 }

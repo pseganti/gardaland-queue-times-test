@@ -1,7 +1,7 @@
 {
   "metadata": {
     "created": "2026-08-15T17:23:15.278Z",
-    "lastUpdated": "2026-12-05T10:14:31.584Z",
+    "lastUpdated": "2026-12-06T09:55:17.001Z",
     "totalMonths": 4
   },
   "months": {
@@ -307,11 +307,11 @@
       "days": [
         {
           "date": "2026-12-05",
-          "crowdLevel": "16%",
-          "crowdIntensity": "unknown",
+          "crowdLevel": "47%",
+          "crowdIntensity": "medium",
           "hours": "10:30-18:00",
           "events": [],
-          "forecast": true,
+          "forecast": false,
           "closed": false,
           "dayOfWeek": "Saturday"
         },
@@ -349,7 +349,7 @@
         },
         {
           "date": "2026-12-12",
-          "crowdLevel": "25%",
+          "crowdLevel": "26%",
           "crowdIntensity": "low",
           "hours": "10:30-18:00",
           "events": [],
@@ -359,7 +359,7 @@
         },
         {
           "date": "2026-12-13",
-          "crowdLevel": "14%",
+          "crowdLevel": "15%",
           "crowdIntensity": "unknown",
           "hours": "10:30-18:00",
           "events": [],
@@ -471,7 +471,7 @@
         },
         {
           "date": "2026-12-30",
-          "crowdLevel": "36%",
+          "crowdLevel": "37%",
           "crowdIntensity": "medium",
           "hours": "10:30-18:00",
           "events": [],
@@ -490,7 +490,7 @@
           "dayOfWeek": "Thursday"
         }
       ],
-      "extractedAt": "2026-12-05T10:14:21.693Z",
+      "extractedAt": "2026-12-06T09:55:06.810Z",
       "source": "https://queue-times.com/parks/12/calendar/2026/12"
     },
     "2027-01": {
@@ -523,7 +523,7 @@
         },
         {
           "date": "2027-01-03",
-          "crowdLevel": "63%",
+          "crowdLevel": "64%",
           "crowdIntensity": "high",
           "hours": "10:30-18:00",
           "events": [],
@@ -533,7 +533,7 @@
         },
         {
           "date": "2027-01-04",
-          "crowdLevel": "56%",
+          "crowdLevel": "57%",
           "crowdIntensity": "medium",
           "hours": "10:30-18:00",
           "events": [],
@@ -564,7 +564,7 @@
           "dayOfWeek": "Wednesday"
         }
       ],
-      "extractedAt": "2026-12-05T10:14:24.247Z",
+      "extractedAt": "2026-12-06T09:55:09.688Z",
       "source": "https://queue-times.com/parks/12/calendar/2027/01"
     }
   }

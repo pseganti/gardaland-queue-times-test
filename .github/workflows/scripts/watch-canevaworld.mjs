@@ -1,4 +1,4 @@
-// Controllo novità CanevaWorld (Eventi, Promozioni) e Gardaland (Offerte biglietti) con avviso su Telegram.
+// Controllo novità CanevaWorld (Eventi, Promozioni, Show & Attrazioni di Movieland) e Gardaland (Offerte biglietti) con avviso su Telegram.
 // Apre le pagine con un browser vero (il sito blocca le letture semplici), legge i riquadri
 // (titolo + testo), li confronta con l'ultima lettura salvata e manda un messaggio solo se
 // qualcosa è stato aggiunto, tolto o modificato.
@@ -18,6 +18,7 @@ const STATE_FILE = path.join(ROOT, 'canevaworld-watch.json');
 const PAGES = [
   { key: 'eventi', label: 'CanevaWorld – Eventi', url: 'https://www.canevaworld.it/eventi.html', mode: 'cards' },
   { key: 'promozioni', label: 'CanevaWorld – Promozioni', url: 'https://www.canevaworld.it/promozioni.html', mode: 'cards' },
+  { key: 'movieland-show-attrazioni', label: 'Movieland – Show & Attrazioni', url: 'https://www.canevaworld.it/showattrazioni.html', mode: 'cards' },
   { key: 'gardaland-offerte', label: 'Gardaland – Offerte biglietti', url: 'https://www.gardaland.it/offerte/offerte-biglietti/', mode: 'text' }
 ];
 

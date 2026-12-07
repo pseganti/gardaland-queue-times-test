@@ -2240,10 +2240,20 @@
       {
         "t": "10:30",
         "open": []
+      },
+      {
+        "t": "10:40",
+        "open": [
+          "magic-house",
+          "wolf-legend",
+          "volaplano",
+          "baby-tour",
+          "l-albero-di-prezzemolo"
+        ]
       }
     ]
   },
-  "updatedAt": "2026-12-07T09:30:58Z",
+  "updatedAt": "2026-12-07T09:40:39Z",
   "source": "queue-times.com",
   "names": {
     "blue-tornado": "Blue Tornado",

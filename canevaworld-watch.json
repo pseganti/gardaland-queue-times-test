@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T09:01:33.226Z",
+  "checkedAt": "2026-12-07T09:01:33.864Z",
   "pages": {
     "eventi": {
       "url": "https://www.canevaworld.it/eventi.html",
@@ -82,10 +82,6 @@
           "text": "ACCENDI LA MAGIA DI MAGIC WINTER:",
           "hash": "3e6ce648870b"
         },
-        "OFFERTA LANCIO": {
-          "text": "OFFERTA LANCIO",
-          "hash": "3b2877fc4cbc"
-        },
         "1 GIORNO MAGIC WINTER - DATA LIBERA": {
           "text": "1 GIORNO MAGIC WINTER - DATA LIBERA",
           "hash": "ce88a9640de0"
@@ -102,33 +98,17 @@
           "text": "Visiti il Parco e Miniland di LEGOLAND® Water Park nello stesso giorno e SEA LIFE Aquarium nello stesso giorno oppure nel giorno consecutivo",
           "hash": "85d0c87e2f93"
         },
-        "🔥Con l'OFFERTA LANCIO, fino al 5 dicembre, hai 7 € di sconto sul prezzo standard!": {
-          "text": "🔥Con l'OFFERTA LANCIO, fino al 5 dicembre, hai 7 € di sconto sul prezzo standard!",
-          "hash": "aecc95a364e0"
-        },
-        "OFFERTA ! Online:": {
-          "text": "OFFERTA ! Online:",
-          "hash": "fba3a30800f5"
-        },
-        "€27": {
-          "text": "€27",
-          "hash": "d8eb5e6da210"
-        },
-        "per adulto": {
-          "text": "per adulto",
-          "hash": "c27de7d7e704"
-        },
-        "Prezzo standard online:": {
-          "text": "Prezzo standard online:",
-          "hash": "e6c35a4489ee"
+        "Online:": {
+          "text": "Online:",
+          "hash": "5645638a4304"
         },
         "€34": {
           "text": "€34",
           "hash": "a2d7cd1b77b2"
         },
-        "L'OFFERTA SCADE IL 5 DICEMBRE 2026!": {
-          "text": "L'OFFERTA SCADE IL 5 DICEMBRE 2026!",
-          "hash": "4323e5ad3e24"
+        "per adulto": {
+          "text": "per adulto",
+          "hash": "c27de7d7e704"
         },
         "Compra Ora": {
           "text": "Compra Ora",
@@ -142,9 +122,9 @@
           "text": "Scegli il giorno esatto della visita dal 5 dicembre al 6 gennaio",
           "hash": "1ff20c6df369"
         },
-        "Prezzo standard online da:": {
-          "text": "Prezzo standard online da:",
-          "hash": "3d1b0478f320"
+        "Online da:": {
+          "text": "Online da:",
+          "hash": "c3449f203cb2"
         },
         "€29": {
           "text": "€29",
@@ -169,6 +149,10 @@
         "👶 Sotto i 90 cm? Il divertimento è gratis!": {
           "text": "👶 Sotto i 90 cm? Il divertimento è gratis!",
           "hash": "4f104dd70c58"
+        },
+        "OFFERTA ! Online:": {
+          "text": "OFFERTA ! Online:",
+          "hash": "fba3a30800f5"
         },
         "44€": {
           "text": "44€",

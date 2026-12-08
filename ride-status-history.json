@@ -3507,10 +3507,16 @@
       {
         "t": "10:30",
         "open": []
+      },
+      {
+        "t": "10:40",
+        "open": [
+          "volaplano"
+        ]
       }
     ]
   },
-  "updatedAt": "2026-12-08T09:30:53Z",
+  "updatedAt": "2026-12-08T09:40:39Z",
   "source": "queue-times.com",
   "names": {
     "blue-tornado": "Blue Tornado",

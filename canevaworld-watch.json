@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T09:01:33.864Z",
+  "checkedAt": "2026-12-08T09:01:38.776Z",
   "pages": {
     "eventi": {
       "url": "https://www.canevaworld.it/eventi.html",
@@ -68,6 +68,119 @@
         "Promozioni Safari Giro Pizza": {
           "text": "Promozioni Safari Giro Pizza Scopri la Savana Interattiva con Pizza e bevande no limits! Promozioni Safari Pizza",
           "hash": "c8b376b1d64e"
+        }
+      }
+    },
+    "movieland-show-attrazioni": {
+      "url": "https://www.canevaworld.it/showattrazioni.html",
+      "items": {
+        "The SuperJet": {
+          "text": "The SuperJet SCOPRI",
+          "hash": "323fc722d250"
+        },
+        "U.S. Army Stunt Show": {
+          "text": "U.S. Army Stunt Show SCOPRI",
+          "hash": "7b236ea5735c"
+        },
+        "Driller": {
+          "text": "Driller SCOPRI",
+          "hash": "62b8f909aef9"
+        },
+        "Medusa - Epic Show": {
+          "text": "Medusa - Epic Show SCOPRI",
+          "hash": "02cf9b3cd7ae"
+        },
+        "K6 - The Royal Intelligence Agency": {
+          "text": "K6 - The Royal Intelligence Agency SCOPRI",
+          "hash": "036f91b29d3f"
+        },
+        "Overdrive Live Set": {
+          "text": "Overdrive Live Set SCOPRI",
+          "hash": "f6eb2b2205d3"
+        },
+        "Disaster The Blockbuster Tour": {
+          "text": "Disaster The Blockbuster Tour SCOPRI",
+          "hash": "b93c4a11b195"
+        },
+        "Magma 2.1": {
+          "text": "Magma 2.1 SCOPRI",
+          "hash": "f97f8756f103"
+        },
+        "Gran Canyon Steamer": {
+          "text": "Gran Canyon Steamer SCOPRI",
+          "hash": "845fff19c6a4"
+        },
+        "Once upon a time in Bugs Town": {
+          "text": "Once upon a time in Bugs Town SCOPRI",
+          "hash": "b8116235742e"
+        },
+        "Casinò": {
+          "text": "Casinò SCOPRI",
+          "hash": "fec76f779790"
+        },
+        "Antares Interstellar Space Lines": {
+          "text": "Antares Interstellar Space Lines SCOPRI",
+          "hash": "a19c04cad54e"
+        },
+        "Iron Pick": {
+          "text": "Iron Pick SCOPRI",
+          "hash": "889acf6bfe49"
+        },
+        "The Horror House presents: HOLMES HOTEL": {
+          "text": "The Horror House presents: HOLMES HOTEL SCOPRI",
+          "hash": "27afd728064d"
+        },
+        "Eldorado Express": {
+          "text": "Eldorado Express SCOPRI",
+          "hash": "16d3a8dfc8ef"
+        },
+        "We are Back": {
+          "text": "We are Back SCOPRI",
+          "hash": "b663bd457c66"
+        },
+        "Diabolik Invertigo": {
+          "text": "Diabolik Invertigo SCOPRI",
+          "hash": "56797b8c8d81"
+        },
+        "Space Mission Orbit": {
+          "text": "Space Mission Orbit SCOPRI",
+          "hash": "87b8698fb935"
+        },
+        "Hollywood Action Tower": {
+          "text": "Hollywood Action Tower SCOPRI",
+          "hash": "c91180d44ce7"
+        },
+        "Bandido - The Magic Ride": {
+          "text": "Bandido - The Magic Ride SCOPRI",
+          "hash": "b079e9856ce1"
+        },
+        "Space Jumper": {
+          "text": "Space Jumper SCOPRI",
+          "hash": "9eab9fc45002"
+        },
+        "Kitt MiniJet": {
+          "text": "Kitt MiniJet SCOPRI",
+          "hash": "f29699fdb480"
+        },
+        "Sahara Jeep": {
+          "text": "Sahara Jeep SCOPRI",
+          "hash": "ca420a7a32a8"
+        },
+        "Fantasmik": {
+          "text": "Fantasmik SCOPRI",
+          "hash": "54a53eb67343"
+        },
+        "Panorama Tram": {
+          "text": "Panorama Tram SCOPRI",
+          "hash": "b95e12cfd04b"
+        },
+        "Cooter's Rodeo": {
+          "text": "Cooter's Rodeo SCOPRI",
+          "hash": "71793a1df390"
+        },
+        "Katapult": {
+          "text": "Katapult SCOPRI",
+          "hash": "0cd81bf7f1ee"
         }
       }
     },

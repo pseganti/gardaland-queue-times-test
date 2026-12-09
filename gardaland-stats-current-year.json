@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-08T13:47:09.310Z",
+    "lastUpdated": "2026-12-09T15:42:27.731Z",
     "source": "https://queue-times.com/parks/12/stats",
-    "totalRides": 32
+    "totalRides": 24
   },
   "rides": [
     {
@@ -25,13 +25,6 @@
       "isArchived": false,
       "avgWaitMinutes": 23,
       "avgMaxWaitMinutes": 45
-    },
-    {
-      "id": 444,
-      "name": "Fuga da Atlantide",
-      "isArchived": false,
-      "avgWaitMinutes": 19,
-      "avgMaxWaitMinutes": 33
     },
     {
       "id": 1905,
@@ -66,7 +59,7 @@
       "name": "Volaplano",
       "isArchived": false,
       "avgWaitMinutes": 14,
-      "avgMaxWaitMinutes": 30
+      "avgMaxWaitMinutes": 29
     },
     {
       "id": 443,
@@ -76,32 +69,11 @@
       "avgMaxWaitMinutes": 22
     },
     {
-      "id": 453,
-      "name": "Jungle Rapids",
-      "isArchived": false,
-      "avgWaitMinutes": 12,
-      "avgMaxWaitMinutes": 26
-    },
-    {
-      "id": 11806,
-      "name": "Jumanji The Labyrinth",
-      "isArchived": false,
-      "avgWaitMinutes": 10,
-      "avgMaxWaitMinutes": 14
-    },
-    {
       "id": 6696,
       "name": "Space Vertigo",
       "isArchived": false,
       "avgWaitMinutes": 10,
       "avgMaxWaitMinutes": 17
-    },
-    {
-      "id": 447,
-      "name": "Ortobruco Tour",
-      "isArchived": false,
-      "avgWaitMinutes": 9,
-      "avgMaxWaitMinutes": 16
     },
     {
       "id": 6647,
@@ -123,20 +95,6 @@
       "isArchived": false,
       "avgWaitMinutes": 8,
       "avgMaxWaitMinutes": 15
-    },
-    {
-      "id": 6689,
-      "name": "Monorotaia",
-      "isArchived": false,
-      "avgWaitMinutes": 8,
-      "avgMaxWaitMinutes": 13
-    },
-    {
-      "id": 6685,
-      "name": "Flying Island",
-      "isArchived": false,
-      "avgWaitMinutes": 6,
-      "avgMaxWaitMinutes": 8
     },
     {
       "id": 8842,
@@ -172,13 +130,6 @@
       "isArchived": false,
       "avgWaitMinutes": 5,
       "avgMaxWaitMinutes": 5
-    },
-    {
-      "id": 6690,
-      "name": "Peter Pan",
-      "isArchived": false,
-      "avgWaitMinutes": 5,
-      "avgMaxWaitMinutes": 7
     },
     {
       "id": 6683,
@@ -221,13 +172,6 @@
       "isArchived": false,
       "avgWaitMinutes": 3,
       "avgMaxWaitMinutes": 4
-    },
-    {
-      "id": 6691,
-      "name": "Superbaby",
-      "isArchived": false,
-      "avgWaitMinutes": 2,
-      "avgMaxWaitMinutes": 2
     }
   ]
 }

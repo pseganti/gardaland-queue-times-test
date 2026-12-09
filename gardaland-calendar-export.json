@@ -1,7 +1,7 @@
 {
   "metadata": {
     "created": "2026-08-15T17:23:15.278Z",
-    "lastUpdated": "2026-12-08T12:50:23.426Z",
+    "lastUpdated": "2026-12-09T14:17:39.569Z",
     "totalMonths": 4
   },
   "months": {
@@ -337,19 +337,19 @@
         },
         {
           "date": "2026-12-08",
-          "crowdLevel": "31%",
-          "crowdIntensity": "low",
+          "crowdLevel": "48%",
+          "crowdIntensity": "medium",
           "hours": "10:30-18:00",
           "events": [
             "Public Holiday"
           ],
-          "forecast": true,
+          "forecast": false,
           "closed": false,
           "dayOfWeek": "Tuesday"
         },
         {
           "date": "2026-12-12",
-          "crowdLevel": "27%",
+          "crowdLevel": "29%",
           "crowdIntensity": "low",
           "hours": "10:30-18:00",
           "events": [],
@@ -359,7 +359,7 @@
         },
         {
           "date": "2026-12-13",
-          "crowdLevel": "17%",
+          "crowdLevel": "19%",
           "crowdIntensity": "unknown",
           "hours": "10:30-18:00",
           "events": [],
@@ -369,7 +369,7 @@
         },
         {
           "date": "2026-12-19",
-          "crowdLevel": "42%",
+          "crowdLevel": "43%",
           "crowdIntensity": "medium",
           "hours": "10:30-18:00",
           "events": [],
@@ -379,7 +379,7 @@
         },
         {
           "date": "2026-12-20",
-          "crowdLevel": "28%",
+          "crowdLevel": "29%",
           "crowdIntensity": "low",
           "hours": "10:30-18:00",
           "events": [],
@@ -481,7 +481,7 @@
         },
         {
           "date": "2026-12-31",
-          "crowdLevel": "44%",
+          "crowdLevel": "43%",
           "crowdIntensity": "medium",
           "hours": "10:30-18:00",
           "events": [],
@@ -490,7 +490,7 @@
           "dayOfWeek": "Thursday"
         }
       ],
-      "extractedAt": "2026-12-08T12:50:14.257Z",
+      "extractedAt": "2026-12-09T14:17:29.836Z",
       "source": "https://queue-times.com/parks/12/calendar/2026/12"
     },
     "2027-01": {
@@ -513,7 +513,7 @@
         },
         {
           "date": "2027-01-02",
-          "crowdLevel": "77%",
+          "crowdLevel": "76%",
           "crowdIntensity": "high",
           "hours": "10:30-18:00",
           "events": [],
@@ -564,7 +564,7 @@
           "dayOfWeek": "Wednesday"
         }
       ],
-      "extractedAt": "2026-12-08T12:50:16.578Z",
+      "extractedAt": "2026-12-09T14:17:32.260Z",
       "source": "https://queue-times.com/parks/12/calendar/2027/01"
     }
   }

@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "scrapedAt": "2026-12-07T08:01:47.786Z",
+  "date": "2026-12-10",
+  "scrapedAt": "2026-12-10T08:02:24.393Z",
   "source": "https://www.gardaland.it/esplora-gardaland/gardaland-park/show/",
   "event": "Magic Winter",
   "period": {
@@ -27,7 +27,8 @@
       "place": "Gardaland Theatre",
       "durationMinutes": 25,
       "times": [
-        "14:30"
+        "14:30",
+        "16:30"
       ],
       "timesLine": "14:30, 16:30*",
       "notes": [

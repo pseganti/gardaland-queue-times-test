@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T09:01:35.721Z",
+  "checkedAt": "2026-12-11T09:01:38.956Z",
   "pages": {
     "eventi": {
       "url": "https://www.canevaworld.it/eventi.html",
@@ -223,6 +223,14 @@
           "text": "per adulto",
           "hash": "c27de7d7e704"
         },
+        "Alle Biglietterie:": {
+          "text": "Alle Biglietterie:",
+          "hash": "f14e6fabf4d6"
+        },
+        "€36": {
+          "text": "€36",
+          "hash": "32b8e82e5f14"
+        },
         "Compra Ora": {
           "text": "Compra Ora",
           "hash": "b24200b61d62"
@@ -263,6 +271,10 @@
           "text": "👶 Sotto i 90 cm? Il divertimento è gratis!",
           "hash": "4f104dd70c58"
         },
+        "🎄Un'idea regalo originale per il tuo Natale": {
+          "text": "🎄Un'idea regalo originale per il tuo Natale",
+          "hash": "038844b10ed1"
+        },
         "OFFERTA ! Online:": {
           "text": "OFFERTA ! Online:",
           "hash": "fba3a30800f5"
@@ -274,10 +286,6 @@
         "Per Adulto": {
           "text": "Per Adulto",
           "hash": "13b6018ccea9"
-        },
-        "Alle Biglietterie:": {
-          "text": "Alle Biglietterie:",
-          "hash": "f14e6fabf4d6"
         },
         "59€": {
           "text": "59€",

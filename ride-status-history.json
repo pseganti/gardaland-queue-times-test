@@ -3778,10 +3778,17 @@
       {
         "t": "10:30",
         "open": []
+      },
+      {
+        "t": "10:40",
+        "open": [
+          "dragon-rush",
+          "rocket-factory"
+        ]
       }
     ]
   },
-  "updatedAt": "2026-12-12T09:30:59Z",
+  "updatedAt": "2026-12-12T09:40:42Z",
   "source": "queue-times.com",
   "names": {
     "blue-tornado": "Blue Tornado",

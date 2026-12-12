@@ -1,50 +1,49 @@
 {
-  "timestamp": "2026-12-08T16:50:41Z",
-  "lastUpdate": "17:50",
+  "timestamp": "2026-12-12T09:30:59Z",
+  "lastUpdate": "10:30",
   "source": "queue-times.com",
   "status": "active",
   "rides": {
     "blue-tornado": {
       "name": "Blue Tornado",
       "wait_time": 0,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "oblivion-the-black-hole": {
       "name": "Oblivion The Black Hole",
-      "wait_time": 5,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "wait_time": 0,
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "raptor": {
       "name": "Raptor",
-      "wait_time": 5,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "wait_time": 0,
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "shaman": {
       "name": "Shaman",
       "wait_time": 0,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "space-vertigo": {
       "name": "Space Vertigo",
       "wait_time": 0,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "magic-house": {
       "name": "Magic House",
-      "wait_time": 5,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "wait_time": 0,
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "fuga-da-atlantide": {
       "name": "Fuga da Atlantide",
-      "wait_time": 0,
-      "is_open": false,
-      "last_updated": "2026-12-02T10:54:59.000Z"
+      "wait_time": null,
+      "is_open": false
     },
     "colorado-boat": {
       "name": "Colorado Boat",
@@ -54,170 +53,162 @@
     "jumanji-the-adventure": {
       "name": "Jumanji - The Adventure",
       "wait_time": 0,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "jumanji-the-labyrinth": {
       "name": "Jumanji The Labyrinth",
-      "wait_time": 0,
-      "is_open": false,
-      "last_updated": "2026-12-02T10:54:59.000Z"
+      "wait_time": null,
+      "is_open": false
     },
     "jungle-rapids": {
       "name": "Jungle Rapids",
-      "wait_time": 0,
-      "is_open": false,
-      "last_updated": "2026-12-02T10:54:59.000Z"
+      "wait_time": null,
+      "is_open": false
     },
     "mammut": {
       "name": "Mammut",
-      "wait_time": 5,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "wait_time": 0,
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "cinema-4d-experience-prezzemolo-e-l-enigma-svelato": {
       "name": "Cinema 4D Experience: Prezzemolo e l'Enigma Svelato",
-      "wait_time": 10,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "wait_time": 0,
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "animal-treasure-island": {
       "name": "Animal Treasure Island",
       "wait_time": 0,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "dragon-rush": {
       "name": "Dragon Rush",
       "wait_time": 0,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "wolf-legend": {
       "name": "Wolf Legend",
       "wait_time": 0,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "ortobruco-tour": {
       "name": "Ortobruco Tour",
-      "wait_time": 0,
-      "is_open": false,
-      "last_updated": "2026-12-02T10:54:59.000Z"
+      "wait_time": null,
+      "is_open": false
     },
     "volaplano": {
       "name": "Volaplano",
       "wait_time": 0,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "peter-pan": {
       "name": "Peter Pan",
-      "wait_time": 0,
-      "is_open": false,
-      "last_updated": "2026-12-02T10:54:59.000Z"
+      "wait_time": null,
+      "is_open": false
     },
     "baby-pilota": {
       "name": "Baby Pilota",
-      "wait_time": 5,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "wait_time": 0,
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "baby-tour": {
       "name": "Baby Tour",
-      "wait_time": 5,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "wait_time": 0,
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "doremifarm": {
       "name": "Doremifarm",
-      "wait_time": 5,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "wait_time": 0,
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "flying-island": {
       "name": "Flying Island",
-      "wait_time": 0,
-      "is_open": false,
-      "last_updated": "2026-12-02T10:54:59.000Z"
+      "wait_time": null,
+      "is_open": false
     },
     "funny-express": {
       "name": "Funny Express",
-      "wait_time": 5,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "wait_time": 0,
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "giostra-cavalli": {
       "name": "Giostra Cavalli",
-      "wait_time": 5,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "wait_time": 0,
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "l-albero-di-prezzemolo": {
       "name": "L'Albero di Prezzemolo",
-      "wait_time": 5,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "wait_time": 0,
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "monorotaia": {
       "name": "Monorotaia",
-      "wait_time": 0,
-      "is_open": false,
-      "last_updated": "2026-12-02T10:54:59.000Z"
+      "wait_time": null,
+      "is_open": false
     },
     "peppa-pig-land-il-trenino-di-nonno-pig": {
       "name": "Peppa Pig Land - Il Trenino di Nonno Pig",
-      "wait_time": 5,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "wait_time": 0,
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "peppa-pig-land-l-isola-dei-pirati": {
       "name": "Peppa Pig Land - L'isola dei Pirati",
-      "wait_time": 5,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "wait_time": 0,
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "peppa-pig-land-la-casa-di-peppa-pig": {
       "name": "Peppa Pig Land - La Casa di Peppa Pig",
       "wait_time": 0,
       "is_open": false,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "peppa-pig-land-la-mongolfiera-di-peppa-pig": {
       "name": "Peppa Pig Land - La Mongolfiera di Peppa Pig",
-      "wait_time": 5,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "wait_time": 0,
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "prezzemolo-land": {
       "name": "Prezzemolo Land",
-      "wait_time": 0,
-      "is_open": false,
-      "last_updated": "2026-12-02T10:54:59.000Z"
+      "wait_time": null,
+      "is_open": false
     },
     "prezzemolo-magic-village": {
       "name": "Prezzemolo Magic Village",
       "wait_time": 0,
       "is_open": false,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "rocket-factory": {
       "name": "Rocket Factory",
       "wait_time": 0,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     },
     "superbaby": {
       "name": "Superbaby",
-      "wait_time": 0,
-      "is_open": false,
-      "last_updated": "2026-12-02T10:54:59.000Z"
+      "wait_time": null,
+      "is_open": false
     },
     "transgardaland-express": {
       "name": "Transgardaland Express",
-      "wait_time": 5,
-      "is_open": true,
-      "last_updated": "2026-12-08T16:45:01.000Z"
+      "wait_time": 0,
+      "is_open": false,
+      "last_updated": "2026-12-12T09:29:57.000Z"
     }
   }
 }

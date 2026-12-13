@@ -1,7 +1,7 @@
 {
   "metadata": {
     "created": "2026-08-15T17:23:15.278Z",
-    "lastUpdated": "2026-12-12T16:31:37.436Z",
+    "lastUpdated": "2026-12-13T15:33:47.142Z",
     "totalMonths": 4
   },
   "months": {
@@ -337,7 +337,7 @@
         },
         {
           "date": "2026-12-08",
-          "crowdLevel": "49%",
+          "crowdLevel": "48%",
           "crowdIntensity": "medium",
           "hours": "10:30-18:00",
           "events": [
@@ -349,11 +349,11 @@
         },
         {
           "date": "2026-12-12",
-          "crowdLevel": "29%",
-          "crowdIntensity": "low",
+          "crowdLevel": "38%",
+          "crowdIntensity": "medium",
           "hours": "10:30-18:00",
           "events": [],
-          "forecast": true,
+          "forecast": false,
           "closed": false,
           "dayOfWeek": "Saturday"
         },
@@ -369,7 +369,7 @@
         },
         {
           "date": "2026-12-19",
-          "crowdLevel": "43%",
+          "crowdLevel": "45%",
           "crowdIntensity": "medium",
           "hours": "10:30-18:00",
           "events": [],
@@ -379,7 +379,7 @@
         },
         {
           "date": "2026-12-20",
-          "crowdLevel": "28%",
+          "crowdLevel": "29%",
           "crowdIntensity": "low",
           "hours": "10:30-18:00",
           "events": [],
@@ -389,7 +389,7 @@
         },
         {
           "date": "2026-12-21",
-          "crowdLevel": "26%",
+          "crowdLevel": "27%",
           "crowdIntensity": "low",
           "hours": "10:30-18:00",
           "events": [],
@@ -399,7 +399,7 @@
         },
         {
           "date": "2026-12-22",
-          "crowdLevel": "22%",
+          "crowdLevel": "23%",
           "crowdIntensity": "low",
           "hours": "10:30-18:00",
           "events": [],
@@ -409,7 +409,7 @@
         },
         {
           "date": "2026-12-23",
-          "crowdLevel": "23%",
+          "crowdLevel": "24%",
           "crowdIntensity": "low",
           "hours": "10:30-18:00",
           "events": [],
@@ -429,7 +429,7 @@
         },
         {
           "date": "2026-12-26",
-          "crowdLevel": "81%",
+          "crowdLevel": "80%",
           "crowdIntensity": "high",
           "hours": "10:30-18:00",
           "events": [
@@ -441,7 +441,7 @@
         },
         {
           "date": "2026-12-27",
-          "crowdLevel": "49%",
+          "crowdLevel": "51%",
           "crowdIntensity": "medium",
           "hours": "10:30-18:00",
           "events": [],
@@ -451,7 +451,7 @@
         },
         {
           "date": "2026-12-28",
-          "crowdLevel": "44%",
+          "crowdLevel": "45%",
           "crowdIntensity": "medium",
           "hours": "10:30-18:00",
           "events": [],
@@ -490,7 +490,7 @@
           "dayOfWeek": "Thursday"
         }
       ],
-      "extractedAt": "2026-12-12T16:31:27.811Z",
+      "extractedAt": "2026-12-13T15:33:37.810Z",
       "source": "https://queue-times.com/parks/12/calendar/2026/12"
     },
     "2027-01": {
@@ -513,7 +513,7 @@
         },
         {
           "date": "2027-01-02",
-          "crowdLevel": "77%",
+          "crowdLevel": "76%",
           "crowdIntensity": "high",
           "hours": "10:30-18:00",
           "events": [],
@@ -523,7 +523,7 @@
         },
         {
           "date": "2027-01-03",
-          "crowdLevel": "65%",
+          "crowdLevel": "64%",
           "crowdIntensity": "high",
           "hours": "10:30-18:00",
           "events": [],
@@ -533,7 +533,7 @@
         },
         {
           "date": "2027-01-04",
-          "crowdLevel": "58%",
+          "crowdLevel": "57%",
           "crowdIntensity": "medium",
           "hours": "10:30-18:00",
           "events": [],
@@ -543,7 +543,7 @@
         },
         {
           "date": "2027-01-05",
-          "crowdLevel": "46%",
+          "crowdLevel": "44%",
           "crowdIntensity": "medium",
           "hours": "10:30-18:00",
           "events": [],
@@ -564,7 +564,7 @@
           "dayOfWeek": "Wednesday"
         }
       ],
-      "extractedAt": "2026-12-12T16:31:30.352Z",
+      "extractedAt": "2026-12-13T15:33:40.112Z",
       "source": "https://queue-times.com/parks/12/calendar/2027/01"
     }
   }

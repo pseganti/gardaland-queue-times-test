@@ -1,13 +1,6 @@
 {
-  "generatedAt": "2026-12-12T19:07:27.327Z",
+  "generatedAt": "2026-12-13T18:41:16.609Z",
   "crowdForecast": [
-    {
-      "date": "2026-12-12",
-      "label": "sabato 12 dicembre",
-      "hours": "10:30-18:00",
-      "crowdLevel": "29%",
-      "advice": "express_probably_unnecessary"
-    },
     {
       "date": "2026-12-13",
       "label": "domenica 13 dicembre",
@@ -29,36 +22,41 @@
       "date": "2026-12-16",
       "label": "mercoledì 16 dicembre",
       "status": "closed_or_unknown"
+    },
+    {
+      "date": "2026-12-17",
+      "label": "giovedì 17 dicembre",
+      "status": "closed_or_unknown"
     }
   ],
   "bestDays": [
     {
-      "date": "2026-12-13",
-      "label": "domenica 13 dicembre",
+      "date": "2026-12-22",
+      "label": "martedì 22 dicembre",
       "hours": "10:30-18:00",
-      "crowdLevel": "19%",
+      "crowdLevel": "23%",
       "weather": {
-        "tempMax": 6.5,
-        "precipProb": 0,
-        "weatherCode": 45
+        "tempMax": 5.7,
+        "precipProb": 18,
+        "weatherCode": 55
       }
     },
     {
       "date": "2026-12-21",
       "label": "lunedì 21 dicembre",
       "hours": "10:30-18:00",
-      "crowdLevel": "26%",
+      "crowdLevel": "27%",
       "weather": {
-        "tempMax": 8.4,
-        "precipProb": 55,
-        "weatherCode": 51
+        "tempMax": 8.3,
+        "precipProb": 53,
+        "weatherCode": 45
       }
     },
     {
-      "date": "2026-12-22",
-      "label": "martedì 22 dicembre",
+      "date": "2026-12-23",
+      "label": "mercoledì 23 dicembre",
       "hours": "10:30-18:00",
-      "crowdLevel": "22%",
+      "crowdLevel": "24%",
       "weather": null
     }
   ]

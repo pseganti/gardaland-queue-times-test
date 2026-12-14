@@ -1,0 +1,36 @@
+name: Merlin Aktionen Watch (promozioni con codici sconto)
+
+on:
+  # Avvio da cron-job.org (API GitHub "workflow_dispatch"), come gli altri workflow.
+  # Si può sempre avviare anche a mano dalla scheda Actions.
+  workflow_dispatch:
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Controlla le promozioni
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+        run: node .github/workflows/scripts/watch-merlinaktionen.mjs
+
+      - name: Salva lo stato
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add merlinaktionen-watch.json || true
+          git commit -m "auto: merlinaktionen watch [skip ci]" || exit 0
+          git pull --rebase origin main
+          git push

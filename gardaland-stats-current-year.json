@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-13T16:50:40.158Z",
+    "lastUpdated": "2026-12-14T18:10:34.245Z",
     "source": "https://queue-times.com/parks/12/stats",
     "totalRides": 24
   },
@@ -9,7 +9,7 @@
       "id": 10557,
       "name": "Jumanji - The Adventure",
       "isArchived": false,
-      "avgWaitMinutes": 34,
+      "avgWaitMinutes": 33,
       "avgMaxWaitMinutes": 48
     },
     {

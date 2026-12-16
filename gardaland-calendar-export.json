@@ -1,7 +1,7 @@
 {
   "metadata": {
     "created": "2026-08-15T17:23:15.278Z",
-    "lastUpdated": "2026-12-15T21:13:56.862Z",
+    "lastUpdated": "2026-12-16T13:11:55.764Z",
     "totalMonths": 4
   },
   "months": {
@@ -494,7 +494,7 @@
           "dayOfWeek": "Thursday"
         }
       ],
-      "extractedAt": "2026-12-15T21:13:46.930Z",
+      "extractedAt": "2026-12-16T13:11:46.546Z",
       "source": "https://queue-times.com/parks/12/calendar/2026/12"
     },
     "2027-01": {
@@ -568,7 +568,7 @@
           "dayOfWeek": "Wednesday"
         }
       ],
-      "extractedAt": "2026-12-15T21:13:49.415Z",
+      "extractedAt": "2026-12-16T13:11:48.927Z",
       "source": "https://queue-times.com/parks/12/calendar/2027/01"
     }
   }

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "created": "2026-08-15T17:23:15.278Z",
-    "lastUpdated": "2026-12-16T13:11:55.764Z",
+    "lastUpdated": "2026-12-17T08:04:12.784Z",
     "totalMonths": 4
   },
   "months": {
@@ -369,7 +369,7 @@
         },
         {
           "date": "2026-12-19",
-          "crowdLevel": "44%",
+          "crowdLevel": "41%",
           "crowdIntensity": "medium",
           "hours": "10:30-18:00",
           "events": [
@@ -381,8 +381,8 @@
         },
         {
           "date": "2026-12-20",
-          "crowdLevel": "16%",
-          "crowdIntensity": "unknown",
+          "crowdLevel": "0%",
+          "crowdIntensity": "very-low",
           "hours": "10:30-18:00",
           "events": [
             "Rainy Day"
@@ -403,7 +403,7 @@
         },
         {
           "date": "2026-12-22",
-          "crowdLevel": "22%",
+          "crowdLevel": "23%",
           "crowdIntensity": "low",
           "hours": "10:30-18:00",
           "events": [],
@@ -494,7 +494,7 @@
           "dayOfWeek": "Thursday"
         }
       ],
-      "extractedAt": "2026-12-16T13:11:46.546Z",
+      "extractedAt": "2026-12-17T08:04:03.640Z",
       "source": "https://queue-times.com/parks/12/calendar/2026/12"
     },
     "2027-01": {
@@ -568,7 +568,7 @@
           "dayOfWeek": "Wednesday"
         }
       ],
-      "extractedAt": "2026-12-16T13:11:48.927Z",
+      "extractedAt": "2026-12-17T08:04:06.034Z",
       "source": "https://queue-times.com/parks/12/calendar/2027/01"
     }
   }

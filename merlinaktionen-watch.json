@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T08:01:19.400Z",
+  "checkedAt": "2026-12-18T08:01:22.890Z",
   "sitemap": "https://www.merlinaktionen.de/de-de/sitemap.xml",
   "pages": {
     "https://www.merlinaktionen.de/": "2025-02-19T14:04:41.9670000Z",
@@ -56,6 +56,8 @@
     "https://www.merlinaktionen.de/rechtliches/agb/magenta/": "2026-11-06T07:26:21.7970000Z",
     "https://www.merlinaktionen.de/rechtliches/agb/kik-adventskalender/": "2026-11-12T09:53:52.8630000Z",
     "https://www.merlinaktionen.de/rechtliches/agb/kaufland/": "2026-11-27T10:58:55.9870000Z",
+    "https://www.merlinaktionen.de/rechtliches/agb/kinder-map/": "2026-12-17T10:46:10.7100000Z",
+    "https://www.merlinaktionen.de/rechtliches/agb/kinder/": "2026-12-17T11:28:34.9830000Z",
     "https://www.merlinaktionen.de/freikarte/": "2026-06-15T11:26:13.2100000Z",
     "https://www.merlinaktionen.de/free-ticket/": "2026-07-10T08:10:55.3570000Z",
     "https://www.merlinaktionen.de/eisbaerenberlin/": "2025-02-19T14:04:54.7900000Z",
@@ -88,8 +90,9 @@
     "https://www.merlinaktionen.de/mcdonalds-ldcr/": "2026-11-06T07:17:20.2300000Z",
     "https://www.merlinaktionen.de/magenta/": "2026-10-16T13:36:57.3470000Z",
     "https://www.merlinaktionen.de/kik-adventskalender/": "2026-11-23T09:38:08.1570000Z",
-    "https://www.merlinaktionen.de/map/": "2026-12-15T10:36:58.6870000Z",
-    "https://www.merlinaktionen.de/kinder/": "2026-12-01T12:07:40.6900000Z",
-    "https://www.merlinaktionen.de/kaufland/": "2026-11-30T08:21:53.3170000Z"
+    "https://www.merlinaktionen.de/map/": "2026-12-17T13:39:52.1700000Z",
+    "https://www.merlinaktionen.de/kinder/": "2026-12-17T11:30:32.2270000Z",
+    "https://www.merlinaktionen.de/kaufland/": "2026-11-30T08:21:53.3170000Z",
+    "https://www.merlinaktionen.de/kinder-map/": "2026-12-17T11:22:26.3430000Z"
   }
 }

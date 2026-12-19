@@ -3784,10 +3784,32 @@
       {
         "t": "10:31",
         "open": []
+      },
+      {
+        "t": "10:40",
+        "open": [
+          "blue-tornado",
+          "raptor",
+          "shaman",
+          "magic-house",
+          "cinema-4d-experience-prezzemolo-e-l-enigma-svelato",
+          "animal-treasure-island",
+          "dragon-rush",
+          "wolf-legend",
+          "baby-pilota",
+          "baby-tour",
+          "doremifarm",
+          "funny-express",
+          "l-albero-di-prezzemolo",
+          "peppa-pig-land-il-trenino-di-nonno-pig",
+          "peppa-pig-land-l-isola-dei-pirati",
+          "rocket-factory",
+          "transgardaland-express"
+        ]
       }
     ]
   },
-  "updatedAt": "2026-12-19T09:31:00Z",
+  "updatedAt": "2026-12-19T09:40:44Z",
   "source": "queue-times.com",
   "names": {
     "blue-tornado": "Blue Tornado",

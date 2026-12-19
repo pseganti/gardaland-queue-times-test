@@ -1,23 +1,18 @@
 {
-  "generatedAt": "2026-12-18T10:12:27.527Z",
+  "generatedAt": "2026-12-19T09:45:22.599Z",
   "crowdForecast": [
-    {
-      "date": "2026-12-18",
-      "label": "venerdì 18 dicembre",
-      "status": "closed_or_unknown"
-    },
     {
       "date": "2026-12-19",
       "label": "sabato 19 dicembre",
       "hours": "10:30-18:00",
-      "crowdLevel": "41%",
+      "crowdLevel": "39%",
       "advice": "express_probably_unnecessary"
     },
     {
       "date": "2026-12-20",
       "label": "domenica 20 dicembre",
       "hours": "10:30-18:00",
-      "crowdLevel": "19%",
+      "crowdLevel": "1%",
       "advice": "express_probably_unnecessary"
     },
     {
@@ -31,7 +26,14 @@
       "date": "2026-12-22",
       "label": "martedì 22 dicembre",
       "hours": "10:30-18:00",
-      "crowdLevel": "23%",
+      "crowdLevel": "18%",
+      "advice": "express_probably_unnecessary"
+    },
+    {
+      "date": "2026-12-23",
+      "label": "mercoledì 23 dicembre",
+      "hours": "10:30-18:00",
+      "crowdLevel": "25%",
       "advice": "express_probably_unnecessary"
     }
   ],
@@ -40,32 +42,32 @@
       "date": "2026-12-24",
       "label": "giovedì 24 dicembre",
       "hours": "10:30-18:00",
-      "crowdLevel": "27%",
+      "crowdLevel": "28%",
       "weather": {
-        "tempMax": 10.5,
-        "precipProb": 5,
-        "weatherCode": 3
+        "tempMax": 11.8,
+        "precipProb": 11,
+        "weatherCode": 61
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "label": "domenica 20 dicembre",
+      "hours": "10:30-18:00",
+      "crowdLevel": "1%",
+      "weather": {
+        "tempMax": 11.4,
+        "precipProb": 100,
+        "weatherCode": 63
       }
     },
     {
       "date": "2026-12-22",
       "label": "martedì 22 dicembre",
       "hours": "10:30-18:00",
-      "crowdLevel": "23%",
+      "crowdLevel": "18%",
       "weather": {
         "tempMax": 9.2,
-        "precipProb": 42,
-        "weatherCode": 80
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "label": "mercoledì 23 dicembre",
-      "hours": "10:30-18:00",
-      "crowdLevel": "25%",
-      "weather": {
-        "tempMax": 11.8,
-        "precipProb": 39,
+        "precipProb": 46,
         "weatherCode": 45
       }
     }

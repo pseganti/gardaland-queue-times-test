@@ -3820,10 +3820,16 @@
       {
         "t": "10:31",
         "open": []
+      },
+      {
+        "t": "10:40",
+        "open": [
+          "rocket-factory"
+        ]
       }
     ]
   },
-  "updatedAt": "2026-12-21T09:31:01Z",
+  "updatedAt": "2026-12-21T09:40:49Z",
   "source": "queue-times.com",
   "names": {
     "blue-tornado": "Blue Tornado",

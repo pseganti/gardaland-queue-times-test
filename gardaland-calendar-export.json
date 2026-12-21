@@ -1,7 +1,7 @@
 {
   "metadata": {
     "created": "2026-08-15T17:23:15.278Z",
-    "lastUpdated": "2026-12-20T07:37:36.458Z",
+    "lastUpdated": "2026-12-21T08:25:30.782Z",
     "totalMonths": 4
   },
   "months": {
@@ -381,13 +381,13 @@
         },
         {
           "date": "2026-12-20",
-          "crowdLevel": "17%",
-          "crowdIntensity": "unknown",
+          "crowdLevel": "61%",
+          "crowdIntensity": "high",
           "hours": "10:30-18:00",
           "events": [
             "Rainy Day"
           ],
-          "forecast": true,
+          "forecast": false,
           "closed": false,
           "dayOfWeek": "Sunday"
         },
@@ -396,14 +396,16 @@
           "crowdLevel": "27%",
           "crowdIntensity": "low",
           "hours": "10:30-18:00",
-          "events": [],
+          "events": [
+            "Rainy Day"
+          ],
           "forecast": true,
           "closed": false,
           "dayOfWeek": "Monday"
         },
         {
           "date": "2026-12-22",
-          "crowdLevel": "23%",
+          "crowdLevel": "24%",
           "crowdIntensity": "low",
           "hours": "10:30-18:00",
           "events": [],
@@ -413,7 +415,7 @@
         },
         {
           "date": "2026-12-23",
-          "crowdLevel": "25%",
+          "crowdLevel": "26%",
           "crowdIntensity": "low",
           "hours": "10:30-18:00",
           "events": [],
@@ -445,7 +447,7 @@
         },
         {
           "date": "2026-12-27",
-          "crowdLevel": "51%",
+          "crowdLevel": "52%",
           "crowdIntensity": "medium",
           "hours": "10:30-18:00",
           "events": [],
@@ -455,7 +457,7 @@
         },
         {
           "date": "2026-12-28",
-          "crowdLevel": "45%",
+          "crowdLevel": "46%",
           "crowdIntensity": "medium",
           "hours": "10:30-18:00",
           "events": [],
@@ -475,7 +477,7 @@
         },
         {
           "date": "2026-12-30",
-          "crowdLevel": "37%",
+          "crowdLevel": "38%",
           "crowdIntensity": "medium",
           "hours": "10:30-18:00",
           "events": [],
@@ -494,7 +496,7 @@
           "dayOfWeek": "Thursday"
         }
       ],
-      "extractedAt": "2026-12-20T07:37:27.233Z",
+      "extractedAt": "2026-12-21T08:25:21.882Z",
       "source": "https://queue-times.com/parks/12/calendar/2026/12"
     },
     "2027-01": {
@@ -547,7 +549,7 @@
         },
         {
           "date": "2027-01-05",
-          "crowdLevel": "46%",
+          "crowdLevel": "45%",
           "crowdIntensity": "medium",
           "hours": "10:30-18:00",
           "events": [],
@@ -557,7 +559,7 @@
         },
         {
           "date": "2027-01-06",
-          "crowdLevel": "31%",
+          "crowdLevel": "30%",
           "crowdIntensity": "low",
           "hours": "10:30-18:00",
           "events": [
@@ -568,7 +570,7 @@
           "dayOfWeek": "Wednesday"
         }
       ],
-      "extractedAt": "2026-12-20T07:37:29.515Z",
+      "extractedAt": "2026-12-21T08:25:24.114Z",
       "source": "https://queue-times.com/parks/12/calendar/2027/01"
     }
   }

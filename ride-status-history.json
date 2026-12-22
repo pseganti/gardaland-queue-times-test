@@ -3801,10 +3801,18 @@
       {
         "t": "10:31",
         "open": []
+      },
+      {
+        "t": "10:40",
+        "open": [
+          "magic-house",
+          "wolf-legend",
+          "rocket-factory"
+        ]
       }
     ]
   },
-  "updatedAt": "2026-12-22T09:31:08Z",
+  "updatedAt": "2026-12-22T09:40:54Z",
   "source": "queue-times.com",
   "names": {
     "blue-tornado": "Blue Tornado",

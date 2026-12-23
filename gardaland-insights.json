@@ -1,25 +1,18 @@
 {
-  "generatedAt": "2026-12-22T10:55:30.900Z",
+  "generatedAt": "2026-12-23T11:04:01.308Z",
   "crowdForecast": [
-    {
-      "date": "2026-12-22",
-      "label": "martedì 22 dicembre",
-      "hours": "10:30-18:00",
-      "crowdLevel": "24%",
-      "advice": "express_probably_unnecessary"
-    },
     {
       "date": "2026-12-23",
       "label": "mercoledì 23 dicembre",
       "hours": "10:30-18:00",
-      "crowdLevel": "26%",
+      "crowdLevel": "25%",
       "advice": "express_probably_unnecessary"
     },
     {
       "date": "2026-12-24",
       "label": "giovedì 24 dicembre",
       "hours": "10:30-18:00",
-      "crowdLevel": "29%",
+      "crowdLevel": "28%",
       "advice": "express_probably_unnecessary"
     },
     {
@@ -33,27 +26,23 @@
       "hours": "10:30-18:00",
       "crowdLevel": "81%",
       "advice": "express_recommended"
+    },
+    {
+      "date": "2026-12-27",
+      "label": "domenica 27 dicembre",
+      "hours": "10:30-18:00",
+      "crowdLevel": "54%",
+      "advice": "express_probably_unnecessary"
     }
   ],
   "bestDays": [
     {
-      "date": "2026-12-23",
-      "label": "mercoledì 23 dicembre",
-      "hours": "10:30-18:00",
-      "crowdLevel": "26%",
-      "weather": {
-        "tempMax": 6.3,
-        "precipProb": 0,
-        "weatherCode": 80
-      }
-    },
-    {
       "date": "2026-12-24",
       "label": "giovedì 24 dicembre",
       "hours": "10:30-18:00",
-      "crowdLevel": "29%",
+      "crowdLevel": "28%",
       "weather": {
-        "tempMax": 7.2,
+        "tempMax": 5.1,
         "precipProb": 0,
         "weatherCode": 45
       }
@@ -62,10 +51,21 @@
       "date": "2026-12-29",
       "label": "martedì 29 dicembre",
       "hours": "10:30-18:00",
-      "crowdLevel": "36%",
+      "crowdLevel": "37%",
       "weather": {
-        "tempMax": 5.4,
-        "precipProb": 9,
+        "tempMax": 6.5,
+        "precipProb": 5,
+        "weatherCode": 45
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "label": "lunedì 28 dicembre",
+      "hours": "10:30-18:00",
+      "crowdLevel": "48%",
+      "weather": {
+        "tempMax": 8.8,
+        "precipProb": 17,
         "weatherCode": 45
       }
     }

@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T03:02:18.424Z",
+  "updatedAt": "2026-12-23T03:02:14.798Z",
   "source": "https://tickets.gardaland.it",
   "catalog": {
-    "checkedAt": "2026-12-22T03:01:51.436Z",
+    "checkedAt": "2026-12-23T03:01:53.640Z",
     "items": [
       {
         "code": "WINTFIX",
@@ -47,125 +47,117 @@
       "title": "1 GIORNO MAGIC WINTER - Data Selezionata",
       "eventAk": "GDL.EVN86",
       "days": {
-        "2026-12-22": {
-          "priceMin": 30,
-          "priceMax": 32,
-          "available": 14791,
-          "total": 15000,
-          "level": "HIGH",
-          "checkedAt": "2026-12-22T03:01:52.474Z"
-        },
         "2026-12-23": {
           "priceMin": 30,
           "priceMax": 32,
-          "available": 14832,
+          "available": 14650,
           "total": 15000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:01:52.474Z"
+          "checkedAt": "2026-12-23T03:01:54.598Z"
         },
         "2026-12-24": {
           "priceMin": 30,
           "priceMax": 32,
-          "available": 14799,
+          "available": 14731,
           "total": 15000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:01:52.474Z"
+          "checkedAt": "2026-12-23T03:01:54.598Z"
         },
         "2026-12-26": {
           "priceMin": 30,
           "priceMax": 32,
-          "available": 14637,
+          "available": 14583,
           "total": 15000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:01:52.474Z"
+          "checkedAt": "2026-12-23T03:01:54.598Z"
         },
         "2026-12-27": {
           "priceMin": 30,
           "priceMax": 32,
-          "available": 14694,
+          "available": 14666,
           "total": 15000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:01:52.474Z"
+          "checkedAt": "2026-12-23T03:01:54.598Z"
         },
         "2026-12-28": {
           "priceMin": 30,
           "priceMax": 32,
-          "available": 14757,
+          "available": 14729,
           "total": 15000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:01:52.474Z"
+          "checkedAt": "2026-12-23T03:01:54.598Z"
         },
         "2026-12-29": {
           "priceMin": 30,
           "priceMax": 32,
-          "available": 14839,
+          "available": 14827,
           "total": 15000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:01:52.474Z"
+          "checkedAt": "2026-12-23T03:01:54.598Z"
         },
         "2026-12-30": {
-          "priceMin": 27,
-          "priceMax": 29,
-          "available": 14854,
+          "priceMin": 30,
+          "priceMax": 32,
+          "available": 14837,
           "total": 15000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:01:52.474Z"
+          "checkedAt": "2026-12-23T03:01:54.598Z"
         },
         "2026-12-31": {
           "priceMin": 30,
           "priceMax": 32,
-          "available": 14733,
+          "available": 14718,
           "total": 15000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:01:52.474Z"
+          "checkedAt": "2026-12-23T03:01:54.599Z"
         },
         "2027-01-01": {
           "priceMin": 30,
           "priceMax": 32,
-          "available": 14756,
+          "available": 14737,
           "total": 15000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:01:55.036Z"
+          "checkedAt": "2026-12-23T03:01:57.290Z"
         },
         "2027-01-02": {
           "priceMin": 30,
           "priceMax": 32,
-          "available": 14792,
+          "available": 14778,
           "total": 15000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:01:55.036Z"
+          "checkedAt": "2026-12-23T03:01:57.290Z"
         },
         "2027-01-03": {
           "priceMin": 27,
           "priceMax": 29,
-          "available": 14887,
+          "available": 14877,
           "total": 15000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:01:55.036Z"
+          "checkedAt": "2026-12-23T03:01:57.290Z"
         },
         "2027-01-04": {
           "priceMin": 27,
           "priceMax": 29,
-          "available": 14890,
+          "available": 14865,
           "total": 15000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:01:55.036Z"
+          "checkedAt": "2026-12-23T03:01:57.290Z"
         },
         "2027-01-05": {
           "priceMin": 27,
           "priceMax": 29,
-          "available": 14910,
+          "available": 14903,
           "total": 15000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:01:55.036Z"
+          "checkedAt": "2026-12-23T03:01:57.290Z"
         },
         "2027-01-06": {
           "priceMin": 27,
           "priceMax": 29,
-          "available": 14944,
+          "available": 14942,
           "total": 15000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:01:55.036Z"
+          "checkedAt": "2026-12-23T03:01:57.290Z"
         }
       }
     },
@@ -173,21 +165,13 @@
       "title": "Gardaland Express",
       "eventAk": "GDL.EVN67",
       "days": {
-        "2026-12-22": {
-          "priceMin": 15,
-          "priceMax": 40,
-          "available": 983,
-          "total": 1000,
-          "level": "HIGH",
-          "checkedAt": "2026-12-22T03:02:04.762Z"
-        },
         "2026-12-23": {
           "priceMin": 15,
           "priceMax": 40,
-          "available": 987,
+          "available": 977,
           "total": 1000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:02:04.762Z"
+          "checkedAt": "2026-12-23T03:02:04.671Z"
         },
         "2026-12-24": {
           "priceMin": 15,
@@ -195,31 +179,31 @@
           "available": 994,
           "total": 1000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:02:04.762Z"
+          "checkedAt": "2026-12-23T03:02:04.671Z"
         },
         "2026-12-26": {
           "priceMin": 15,
           "priceMax": 40,
-          "available": 973,
+          "available": 969,
           "total": 1000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:02:04.762Z"
+          "checkedAt": "2026-12-23T03:02:04.671Z"
         },
         "2026-12-27": {
           "priceMin": 15,
           "priceMax": 40,
-          "available": 957,
+          "available": 951,
           "total": 1000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:02:04.762Z"
+          "checkedAt": "2026-12-23T03:02:04.671Z"
         },
         "2026-12-28": {
           "priceMin": 15,
           "priceMax": 40,
-          "available": 952,
+          "available": 949,
           "total": 1000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:02:04.762Z"
+          "checkedAt": "2026-12-23T03:02:04.671Z"
         },
         "2026-12-29": {
           "priceMin": 15,
@@ -227,23 +211,23 @@
           "available": 985,
           "total": 1000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:02:04.762Z"
+          "checkedAt": "2026-12-23T03:02:04.671Z"
         },
         "2026-12-30": {
           "priceMin": 15,
           "priceMax": 40,
-          "available": 979,
+          "available": 976,
           "total": 1000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:02:04.762Z"
+          "checkedAt": "2026-12-23T03:02:04.671Z"
         },
         "2026-12-31": {
           "priceMin": 15,
           "priceMax": 40,
-          "available": 966,
+          "available": 962,
           "total": 1000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:02:04.762Z"
+          "checkedAt": "2026-12-23T03:02:04.671Z"
         },
         "2027-01-01": {
           "priceMin": 15,
@@ -251,7 +235,7 @@
           "available": 956,
           "total": 1000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:02:08.525Z"
+          "checkedAt": "2026-12-23T03:02:06.804Z"
         },
         "2027-01-02": {
           "priceMin": 15,
@@ -259,15 +243,15 @@
           "available": 986,
           "total": 1000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:02:08.525Z"
+          "checkedAt": "2026-12-23T03:02:06.804Z"
         },
         "2027-01-03": {
           "priceMin": 15,
           "priceMax": 40,
-          "available": 982,
+          "available": 980,
           "total": 1000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:02:08.525Z"
+          "checkedAt": "2026-12-23T03:02:06.804Z"
         },
         "2027-01-04": {
           "priceMin": 15,
@@ -275,7 +259,7 @@
           "available": 987,
           "total": 1000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:02:08.525Z"
+          "checkedAt": "2026-12-23T03:02:06.804Z"
         },
         "2027-01-05": {
           "priceMin": 15,
@@ -283,7 +267,7 @@
           "available": 991,
           "total": 1000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:02:08.525Z"
+          "checkedAt": "2026-12-23T03:02:06.804Z"
         },
         "2027-01-06": {
           "priceMin": 15,
@@ -291,7 +275,7 @@
           "available": 998,
           "total": 1000,
           "level": "HIGH",
-          "checkedAt": "2026-12-22T03:02:08.525Z"
+          "checkedAt": "2026-12-23T03:02:06.804Z"
         }
       }
     }
@@ -299,7 +283,7 @@
   "shows": {
     "SMAGIC": {
       "title": "Supermagic Elementi",
-      "checkedAt": "2026-12-22T03:02:18.380Z",
+      "checkedAt": "2026-12-23T03:02:14.757Z",
       "performances": []
     }
   }

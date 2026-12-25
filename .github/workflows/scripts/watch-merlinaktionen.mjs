@@ -2,6 +2,7 @@
 // con avviso su Telegram. Legge la sitemap (niente browser), confronta pagine e date con l'ultima
 // lettura salvata e manda un messaggio quando compare, cambia o sparisce una pagina.
 // Per le pagine promo nuove o modificate legge anche titolo e offerta (h1/h2) e segnala se cita Gardaland.
+// Se il sito non si legge (bloccato, errore, formato cambiato) avvisa una volta sola, e di nuovo quando torna leggibile.
 // Stato salvato in merlinaktionen-watch.json nella radice del repository.
 import fs from 'fs';
 import path from 'path';
@@ -18,6 +19,7 @@ const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 const SKIP = ['/suche/', '/newsletter/', '/rechtliches/impressum', '/rechtliches/imprint', '/rechtliches/afdruk', '/rechtliches/cookies'];
 // Oltre questo numero di modifiche nello stesso giro (aggiornamento in blocco del sito) si manda solo il conteggio
 const MAX_CHANGED_DETAIL = 10;
+const RETRY_MS = 15000;
 
 const readJson = (f, fb) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return fb; } };
 const short = (s, n) => (s.length > n ? s.slice(0, n - 1).trimEnd() + '…' : s);
@@ -25,8 +27,11 @@ const rel = u => u.replace(SITE, '') || '/';
 const isAgb = u => u.includes('/rechtliches/agb/');
 const day = d => (d ? d.slice(0, 10) : '?');
 
+// Data e ora italiane, per i messaggi
+const when = iso => (iso ? new Date(iso).toLocaleString('it-IT', { timeZone: 'Europe/Rome', dateStyle: 'short', timeStyle: 'short' }) : 'mai');
+
 async function get(url) {
-  const r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'de-DE,de;q=0.9' } });
+  const r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'de-DE,de;q=0.9' }, signal: AbortSignal.timeout(60000) });
   if (!r.ok) throw new Error(`HTTP ${r.status} su ${url}`);
   return r.text();
 }
@@ -39,6 +44,21 @@ function parseSitemap(xml) {
     if (loc && !SKIP.some(s => rel(loc).startsWith(s))) pages[loc] = lastmod;
   }
   return pages;
+}
+
+// Legge la sitemap con un secondo tentativo, così un intoppo momentaneo non genera avvisi
+async function readSitemap() {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      const pages = parseSitemap(await get(SITEMAP));
+      if (!Object.keys(pages).length) throw new Error('sitemap vuota, pagina di blocco o formato cambiato');
+      return pages;
+    } catch (e) {
+      if (attempt === 2) throw e;
+      console.warn(`⚠️ Sitemap: ${e.message} – riprovo`);
+      await new Promise(r => setTimeout(r, RETRY_MS));
+    }
+  }
 }
 
 const clean = s => s.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&')
@@ -80,29 +100,34 @@ async function sendTelegram(text) {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ chat_id: chat, text: text.slice(i, i + 3900), disable_web_page_preview: true })
     });
-    if (!r.ok) console.warn('⚠️ Telegram:', r.status, await r.text());
+    // Se l'invio fallisce l'esecuzione diventa rossa e lo stato non si salva: al giro dopo l'avviso riparte
+    if (!r.ok) throw new Error(`Telegram ${r.status}: ${await r.text()}`);
   }
 }
 
 async function run() {
   const prev = readJson(STATE_FILE, null);
 
+  const now = new Date().toISOString();
+  const before = prev?.health;
+  const lastOk = before?.lastOk || (prev?.pages ? prev.checkedAt : null);
   let pages;
   try {
-    pages = parseSitemap(await get(SITEMAP));
+    pages = await readSitemap();
   } catch (e) {
-    console.warn(`⚠️ Sitemap non letta: ${e.message}. Stato precedente mantenuto.`);
-    return;
-  }
-  if (!Object.keys(pages).length) {
-    console.warn('⚠️ Sitemap vuota o formato cambiato: stato precedente mantenuto.');
+    // Si tiene lo stato precedente (nessuna falsa novità) e si avvisa solo la prima volta
+    const error = short(e.message, 200);
+    console.warn(`🚫 Sitemap non leggibile: ${error}. Stato precedente mantenuto.`);
+    if (!before?.error) await sendTelegram(`🔧 Merlin Aktionen\n\n🚫 Sito non leggibile\n   Motivo: ${error}\n   Ultima lettura riuscita: ${when(lastOk)}\n🔗 ${SITEMAP}`);
+    fs.writeFileSync(STATE_FILE, JSON.stringify({ ...prev, checkedAt: now, health: { lastOk, error, since: before?.since || now } }, null, 2));
     return;
   }
   console.log(`✅ Sitemap: ${Object.keys(pages).length} pagine`);
 
-  const state = { checkedAt: new Date().toISOString(), sitemap: SITEMAP, pages };
+  const state = { checkedAt: now, sitemap: SITEMAP, health: { lastOk: now }, pages };
+  if (before?.error) await sendTelegram(`🔧 Merlin Aktionen\n\n✅ Sito di nuovo leggibile (era fermo dal ${when(before.since)})`);
 
-  if (!prev) {
+  if (!prev?.pages) {
     const promo = Object.keys(pages).filter(u => !isAgb(u) && !u.includes('/rechtliches/')).length;
     await sendTelegram(`👀 Controllo merlinaktionen.de attivo.\nPagine promo lette: ${promo}.\nTi scrivo quando compare, cambia o sparisce una promozione.\n🔗 ${SITE}`);
     fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 2));

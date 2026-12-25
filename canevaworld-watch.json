@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T09:01:46.031Z",
+  "checkedAt": "2026-12-25T17:24:26.753Z",
   "pages": {
     "eventi": {
       "url": "https://www.canevaworld.it/eventi.html",
@@ -324,6 +324,20 @@
           "hash": "7434b437b664"
         }
       }
+    }
+  },
+  "health": {
+    "eventi": {
+      "lastOk": "2026-12-25T17:24:42.519Z"
+    },
+    "promozioni": {
+      "lastOk": "2026-12-25T17:24:46.266Z"
+    },
+    "movieland-show-attrazioni": {
+      "lastOk": "2026-12-25T17:24:49.977Z"
+    },
+    "gardaland-offerte": {
+      "lastOk": "2026-12-25T17:24:57.513Z"
     }
   }
 }

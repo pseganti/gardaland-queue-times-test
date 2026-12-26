@@ -1,11 +1,6 @@
 {
-  "generatedAt": "2026-12-25T11:15:12.452Z",
+  "generatedAt": "2026-12-26T10:44:59.954Z",
   "crowdForecast": [
-    {
-      "date": "2026-12-25",
-      "label": "venerdì 25 dicembre",
-      "status": "closed_or_unknown"
-    },
     {
       "date": "2026-12-26",
       "label": "sabato 26 dicembre",
@@ -17,7 +12,7 @@
       "date": "2026-12-27",
       "label": "domenica 27 dicembre",
       "hours": "10:30-18:00",
-      "crowdLevel": "57%",
+      "crowdLevel": "48%",
       "advice": "express_probably_unnecessary"
     },
     {
@@ -31,7 +26,14 @@
       "date": "2026-12-29",
       "label": "martedì 29 dicembre",
       "hours": "10:30-18:00",
-      "crowdLevel": "38%",
+      "crowdLevel": "39%",
+      "advice": "express_probably_unnecessary"
+    },
+    {
+      "date": "2026-12-30",
+      "label": "mercoledì 30 dicembre",
+      "hours": "10:30-18:00",
+      "crowdLevel": "42%",
       "advice": "express_probably_unnecessary"
     }
   ],
@@ -40,10 +42,10 @@
       "date": "2026-12-29",
       "label": "martedì 29 dicembre",
       "hours": "10:30-18:00",
-      "crowdLevel": "38%",
+      "crowdLevel": "39%",
       "weather": {
-        "tempMax": 7.6,
-        "precipProb": 2,
+        "tempMax": 6.7,
+        "precipProb": 0,
         "weatherCode": 45
       }
     },
@@ -53,20 +55,20 @@
       "hours": "10:30-18:00",
       "crowdLevel": "40%",
       "weather": {
-        "tempMax": 7.9,
-        "precipProb": 41,
-        "weatherCode": 45
+        "tempMax": 7.3,
+        "precipProb": 38,
+        "weatherCode": 61
       }
     },
     {
-      "date": "2026-12-28",
-      "label": "lunedì 28 dicembre",
+      "date": "2026-12-30",
+      "label": "mercoledì 30 dicembre",
       "hours": "10:30-18:00",
-      "crowdLevel": "49%",
+      "crowdLevel": "42%",
       "weather": {
-        "tempMax": 8.4,
-        "precipProb": 35,
-        "weatherCode": 61
+        "tempMax": 5.2,
+        "precipProb": 58,
+        "weatherCode": 63
       }
     }
   ]

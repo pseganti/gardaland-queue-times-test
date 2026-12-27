@@ -3816,10 +3816,32 @@
           "peppa-pig-land-la-mongolfiera-di-peppa-pig",
           "transgardaland-express"
         ]
+      },
+      {
+        "t": "11:10",
+        "open": [
+          "space-vertigo",
+          "magic-house",
+          "jumanji-the-adventure",
+          "cinema-4d-experience-prezzemolo-e-l-enigma-svelato",
+          "animal-treasure-island",
+          "wolf-legend",
+          "volaplano",
+          "baby-pilota",
+          "baby-tour",
+          "doremifarm",
+          "funny-express",
+          "giostra-cavalli",
+          "l-albero-di-prezzemolo",
+          "peppa-pig-land-il-trenino-di-nonno-pig",
+          "peppa-pig-land-l-isola-dei-pirati",
+          "peppa-pig-land-la-mongolfiera-di-peppa-pig",
+          "transgardaland-express"
+        ]
       }
     ]
   },
-  "updatedAt": "2026-12-27T10:01:18Z",
+  "updatedAt": "2026-12-27T10:10:51Z",
   "source": "queue-times.com",
   "names": {
     "blue-tornado": "Blue Tornado",

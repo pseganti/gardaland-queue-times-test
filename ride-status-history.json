@@ -3769,10 +3769,14 @@
       {
         "t": "10:31",
         "open": []
+      },
+      {
+        "t": "10:40",
+        "open": []
       }
     ]
   },
-  "updatedAt": "2026-12-27T09:31:23Z",
+  "updatedAt": "2026-12-27T09:40:57Z",
   "source": "queue-times.com",
   "names": {
     "blue-tornado": "Blue Tornado",

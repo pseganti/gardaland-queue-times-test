@@ -1,18 +1,11 @@
 {
-  "generatedAt": "2026-12-26T10:44:59.954Z",
+  "generatedAt": "2026-12-27T10:51:02.600Z",
   "crowdForecast": [
-    {
-      "date": "2026-12-26",
-      "label": "sabato 26 dicembre",
-      "hours": "10:30-18:00",
-      "crowdLevel": "81%",
-      "advice": "express_recommended"
-    },
     {
       "date": "2026-12-27",
       "label": "domenica 27 dicembre",
       "hours": "10:30-18:00",
-      "crowdLevel": "48%",
+      "crowdLevel": "51%",
       "advice": "express_probably_unnecessary"
     },
     {
@@ -33,7 +26,14 @@
       "date": "2026-12-30",
       "label": "mercoledì 30 dicembre",
       "hours": "10:30-18:00",
-      "crowdLevel": "42%",
+      "crowdLevel": "40%",
+      "advice": "express_probably_unnecessary"
+    },
+    {
+      "date": "2026-12-31",
+      "label": "giovedì 31 dicembre",
+      "hours": "10:30-18:00",
+      "crowdLevel": "32%",
       "advice": "express_probably_unnecessary"
     }
   ],
@@ -44,31 +44,31 @@
       "hours": "10:30-18:00",
       "crowdLevel": "39%",
       "weather": {
-        "tempMax": 6.7,
+        "tempMax": 5.6,
         "precipProb": 0,
         "weatherCode": 45
       }
     },
     {
-      "date": "2027-01-01",
-      "label": "venerdì 1 gennaio",
+      "date": "2027-01-05",
+      "label": "martedì 5 gennaio",
       "hours": "10:30-18:00",
-      "crowdLevel": "40%",
+      "crowdLevel": "43%",
       "weather": {
-        "tempMax": 7.3,
-        "precipProb": 38,
-        "weatherCode": 61
+        "tempMax": 5.6,
+        "precipProb": 20,
+        "weatherCode": 51
       }
     },
     {
-      "date": "2026-12-30",
-      "label": "mercoledì 30 dicembre",
+      "date": "2026-12-28",
+      "label": "lunedì 28 dicembre",
       "hours": "10:30-18:00",
-      "crowdLevel": "42%",
+      "crowdLevel": "49%",
       "weather": {
-        "tempMax": 5.2,
-        "precipProb": 58,
-        "weatherCode": 63
+        "tempMax": 6.1,
+        "precipProb": 18,
+        "weatherCode": 45
       }
     }
   ]

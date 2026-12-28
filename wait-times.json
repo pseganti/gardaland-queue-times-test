@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-28T11:37:52Z",
-  "lastUpdate": "12:37",
+  "timestamp": "2026-12-28T11:40:54Z",
+  "lastUpdate": "12:40",
   "source": "queue-times.com",
   "status": "active",
   "rides": {
@@ -38,7 +38,7 @@
       "name": "Magic House",
       "wait_time": 5,
       "is_open": true,
-      "last_updated": "2026-12-28T11:35:20.000Z"
+      "last_updated": "2026-12-28T11:40:14.000Z"
     },
     "fuga-da-atlantide": {
       "name": "Fuga da Atlantide",

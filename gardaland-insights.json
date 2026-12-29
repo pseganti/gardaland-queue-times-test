@@ -1,13 +1,6 @@
 {
-  "generatedAt": "2026-12-28T12:41:21.095Z",
+  "generatedAt": "2026-12-29T11:52:12.337Z",
   "crowdForecast": [
-    {
-      "date": "2026-12-28",
-      "label": "lunedì 28 dicembre",
-      "hours": "10:30-18:00",
-      "crowdLevel": "50%",
-      "advice": "express_probably_unnecessary"
-    },
     {
       "date": "2026-12-29",
       "label": "martedì 29 dicembre",
@@ -19,22 +12,29 @@
       "date": "2026-12-30",
       "label": "mercoledì 30 dicembre",
       "hours": "10:30-18:00",
-      "crowdLevel": "41%",
+      "crowdLevel": "38%",
       "advice": "express_probably_unnecessary"
     },
     {
       "date": "2026-12-31",
       "label": "giovedì 31 dicembre",
       "hours": "10:30-18:00",
-      "crowdLevel": "8%",
+      "crowdLevel": "24%",
       "advice": "express_probably_unnecessary"
     },
     {
       "date": "2027-01-01",
       "label": "venerdì 1 gennaio",
       "hours": "10:30-18:00",
-      "crowdLevel": "39%",
+      "crowdLevel": "42%",
       "advice": "express_probably_unnecessary"
+    },
+    {
+      "date": "2027-01-02",
+      "label": "sabato 2 gennaio",
+      "hours": "10:30-18:00",
+      "crowdLevel": "77%",
+      "advice": "express_recommended"
     }
   ],
   "bestDays": [
@@ -44,31 +44,31 @@
       "hours": "10:30-18:00",
       "crowdLevel": "31%",
       "weather": {
-        "tempMax": 5.5,
-        "precipProb": 7,
+        "tempMax": 7.6,
+        "precipProb": 4,
         "weatherCode": 3
       }
     },
     {
-      "date": "2026-12-29",
-      "label": "martedì 29 dicembre",
+      "date": "2026-12-30",
+      "label": "mercoledì 30 dicembre",
       "hours": "10:30-18:00",
       "crowdLevel": "38%",
       "weather": {
-        "tempMax": 7.5,
-        "precipProb": 0,
-        "weatherCode": 51
+        "tempMax": 6.9,
+        "precipProb": 8,
+        "weatherCode": 61
       }
     },
     {
-      "date": "2026-12-31",
-      "label": "giovedì 31 dicembre",
+      "date": "2027-01-01",
+      "label": "venerdì 1 gennaio",
       "hours": "10:30-18:00",
-      "crowdLevel": "8%",
+      "crowdLevel": "42%",
       "weather": {
-        "tempMax": 7.6,
-        "precipProb": 100,
-        "weatherCode": 80
+        "tempMax": 6.5,
+        "precipProb": 25,
+        "weatherCode": 61
       }
     }
   ]

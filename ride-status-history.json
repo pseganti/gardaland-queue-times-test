@@ -3750,10 +3750,29 @@
       {
         "t": "10:31",
         "open": []
+      },
+      {
+        "t": "10:41",
+        "open": [
+          "blue-tornado",
+          "oblivion-the-black-hole",
+          "shaman",
+          "magic-house",
+          "cinema-4d-experience-prezzemolo-e-l-enigma-svelato",
+          "animal-treasure-island",
+          "wolf-legend",
+          "volaplano",
+          "baby-tour",
+          "doremifarm",
+          "funny-express",
+          "l-albero-di-prezzemolo",
+          "peppa-pig-land-l-isola-dei-pirati",
+          "transgardaland-express"
+        ]
       }
     ]
   },
-  "updatedAt": "2026-12-29T09:31:08Z",
+  "updatedAt": "2026-12-29T09:41:06Z",
   "source": "queue-times.com",
   "names": {
     "blue-tornado": "Blue Tornado",

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-29T10:13:49.388Z",
+    "lastUpdated": "2026-12-30T10:04:56.012Z",
     "source": "https://queue-times.com/parks/12/stats",
     "totalRides": 24
   },
@@ -31,7 +31,7 @@
       "name": "Oblivion The Black Hole",
       "isArchived": false,
       "avgWaitMinutes": 18,
-      "avgMaxWaitMinutes": 31
+      "avgMaxWaitMinutes": 30
     },
     {
       "id": 13626,

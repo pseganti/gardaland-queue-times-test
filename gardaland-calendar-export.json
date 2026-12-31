@@ -1,7 +1,7 @@
 {
   "metadata": {
     "created": "2026-08-15T17:23:15.278Z",
-    "lastUpdated": "2026-12-30T08:59:35.033Z",
+    "lastUpdated": "2026-12-31T08:58:18.569Z",
     "totalMonths": 4
   },
   "months": {
@@ -477,17 +477,17 @@
         },
         {
           "date": "2026-12-30",
-          "crowdLevel": "40%",
+          "crowdLevel": "44%",
           "crowdIntensity": "medium",
           "hours": "10:30-18:00",
           "events": [],
-          "forecast": true,
+          "forecast": false,
           "closed": false,
           "dayOfWeek": "Wednesday"
         },
         {
           "date": "2026-12-31",
-          "crowdLevel": "32%",
+          "crowdLevel": "34%",
           "crowdIntensity": "low",
           "hours": "10:30-18:00",
           "events": [
@@ -498,7 +498,7 @@
           "dayOfWeek": "Thursday"
         }
       ],
-      "extractedAt": "2026-12-30T08:59:25.608Z",
+      "extractedAt": "2026-12-31T08:58:09.042Z",
       "source": "https://queue-times.com/parks/12/calendar/2026/12"
     },
     "2027-01": {
@@ -509,7 +509,7 @@
       "days": [
         {
           "date": "2027-01-01",
-          "crowdLevel": "42%",
+          "crowdLevel": "41%",
           "crowdIntensity": "medium",
           "hours": "10:30-18:00",
           "events": [
@@ -521,7 +521,7 @@
         },
         {
           "date": "2027-01-02",
-          "crowdLevel": "76%",
+          "crowdLevel": "78%",
           "crowdIntensity": "high",
           "hours": "10:30-18:00",
           "events": [],
@@ -531,12 +531,10 @@
         },
         {
           "date": "2027-01-03",
-          "crowdLevel": "67%",
+          "crowdLevel": "64%",
           "crowdIntensity": "high",
           "hours": "10:30-18:00",
-          "events": [
-            "Rainy Day"
-          ],
+          "events": [],
           "forecast": true,
           "closed": false,
           "dayOfWeek": "Sunday"
@@ -553,7 +551,7 @@
         },
         {
           "date": "2027-01-05",
-          "crowdLevel": "46%",
+          "crowdLevel": "48%",
           "crowdIntensity": "medium",
           "hours": "10:30-18:00",
           "events": [],
@@ -563,7 +561,7 @@
         },
         {
           "date": "2027-01-06",
-          "crowdLevel": "31%",
+          "crowdLevel": "32%",
           "crowdIntensity": "low",
           "hours": "10:30-18:00",
           "events": [
@@ -574,7 +572,7 @@
           "dayOfWeek": "Wednesday"
         }
       ],
-      "extractedAt": "2026-12-30T08:59:27.906Z",
+      "extractedAt": "2026-12-31T08:58:11.438Z",
       "source": "https://queue-times.com/parks/12/calendar/2027/01"
     }
   }

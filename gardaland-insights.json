@@ -1,32 +1,25 @@
 {
-  "generatedAt": "2027-01-01T11:59:33.682Z",
+  "generatedAt": "2027-01-02T10:59:03.062Z",
   "crowdForecast": [
-    {
-      "date": "2027-01-01",
-      "label": "venerdì 1 gennaio",
-      "hours": "10:30-18:00",
-      "crowdLevel": "41%",
-      "advice": "express_probably_unnecessary"
-    },
     {
       "date": "2027-01-02",
       "label": "sabato 2 gennaio",
       "hours": "10:30-18:00",
-      "crowdLevel": "80%",
+      "crowdLevel": "71%",
       "advice": "express_recommended"
     },
     {
       "date": "2027-01-03",
       "label": "domenica 3 gennaio",
       "hours": "10:30-18:00",
-      "crowdLevel": "69%",
+      "crowdLevel": "67%",
       "advice": "express_recommended"
     },
     {
       "date": "2027-01-04",
       "label": "lunedì 4 gennaio",
       "hours": "10:30-18:00",
-      "crowdLevel": "62%",
+      "crowdLevel": "60%",
       "advice": "express_recommended"
     },
     {
@@ -34,6 +27,13 @@
       "label": "martedì 5 gennaio",
       "hours": "10:30-18:00",
       "crowdLevel": "48%",
+      "advice": "express_probably_unnecessary"
+    },
+    {
+      "date": "2027-01-06",
+      "label": "mercoledì 6 gennaio",
+      "hours": "10:30-18:00",
+      "crowdLevel": "34%",
       "advice": "express_probably_unnecessary"
     }
   ],
@@ -44,8 +44,8 @@
       "hours": "10:30-18:00",
       "crowdLevel": "34%",
       "weather": {
-        "tempMax": 4.9,
-        "precipProb": 0,
+        "tempMax": 6.4,
+        "precipProb": 3,
         "weatherCode": 3
       }
     },
@@ -55,7 +55,7 @@
       "hours": "10:30-18:00",
       "crowdLevel": "48%",
       "weather": {
-        "tempMax": 6.4,
+        "tempMax": 5.2,
         "precipProb": 0,
         "weatherCode": 2
       }
@@ -64,11 +64,11 @@
       "date": "2027-01-04",
       "label": "lunedì 4 gennaio",
       "hours": "10:30-18:00",
-      "crowdLevel": "62%",
+      "crowdLevel": "60%",
       "weather": {
-        "tempMax": 9.2,
+        "tempMax": 8,
         "precipProb": 0,
-        "weatherCode": 3
+        "weatherCode": 0
       }
     }
   ]

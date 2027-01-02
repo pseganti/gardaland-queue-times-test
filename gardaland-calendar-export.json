@@ -1,7 +1,7 @@
 {
   "metadata": {
     "created": "2026-08-15T17:23:15.278Z",
-    "lastUpdated": "2027-01-01T09:19:58.962Z",
+    "lastUpdated": "2027-01-02T08:48:42.254Z",
     "totalMonths": 4
   },
   "months": {
@@ -509,19 +509,19 @@
       "days": [
         {
           "date": "2027-01-01",
-          "crowdLevel": "41%",
-          "crowdIntensity": "medium",
+          "crowdLevel": "81%",
+          "crowdIntensity": "high",
           "hours": "10:30-18:00",
           "events": [
             "Public Holiday"
           ],
-          "forecast": true,
+          "forecast": false,
           "closed": false,
           "dayOfWeek": "Friday"
         },
         {
           "date": "2027-01-02",
-          "crowdLevel": "80%",
+          "crowdLevel": "71%",
           "crowdIntensity": "high",
           "hours": "10:30-18:00",
           "events": [
@@ -533,7 +533,7 @@
         },
         {
           "date": "2027-01-03",
-          "crowdLevel": "69%",
+          "crowdLevel": "67%",
           "crowdIntensity": "high",
           "hours": "10:30-18:00",
           "events": [],
@@ -543,7 +543,7 @@
         },
         {
           "date": "2027-01-04",
-          "crowdLevel": "62%",
+          "crowdLevel": "60%",
           "crowdIntensity": "high",
           "hours": "10:30-18:00",
           "events": [],
@@ -574,7 +574,7 @@
           "dayOfWeek": "Wednesday"
         }
       ],
-      "extractedAt": "2027-01-01T09:19:49.084Z",
+      "extractedAt": "2027-01-02T08:48:32.388Z",
       "source": "https://queue-times.com/parks/12/calendar/2027/01"
     }
   }

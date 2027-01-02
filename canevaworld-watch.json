@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T09:01:45.332Z",
+  "checkedAt": "2027-01-02T09:01:37.186Z",
   "pages": {
     "eventi": {
       "url": "https://www.canevaworld.it/eventi.html",
@@ -328,16 +328,16 @@
   },
   "health": {
     "eventi": {
-      "lastOk": "2027-01-01T09:01:54.629Z"
+      "lastOk": "2027-01-02T09:01:41.980Z"
     },
     "promozioni": {
-      "lastOk": "2027-01-01T09:01:58.732Z"
+      "lastOk": "2027-01-02T09:01:45.536Z"
     },
     "movieland-show-attrazioni": {
-      "lastOk": "2027-01-01T09:02:02.364Z"
+      "lastOk": "2027-01-02T09:01:49.130Z"
     },
     "gardaland-offerte": {
-      "lastOk": "2027-01-01T09:02:08.855Z"
+      "lastOk": "2027-01-02T09:01:56.565Z"
     }
   }
 }

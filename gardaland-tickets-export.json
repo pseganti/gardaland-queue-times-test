@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T03:02:16.085Z",
+  "updatedAt": "2027-01-02T03:02:01.036Z",
   "source": "https://tickets.gardaland.it",
   "catalog": {
-    "checkedAt": "2027-01-01T03:01:39.103Z",
+    "checkedAt": "2027-01-02T03:01:37.993Z",
     "items": [
       {
         "code": "WINTFIX",
@@ -47,53 +47,45 @@
       "title": "1 GIORNO MAGIC WINTER - Data Selezionata",
       "eventAk": "GDL.EVN86",
       "days": {
-        "2027-01-01": {
+        "2027-01-02": {
           "priceMin": 32,
           "priceMax": 34,
-          "available": 13871,
+          "available": 13957,
           "total": 15000,
           "level": "HIGH",
-          "checkedAt": "2027-01-01T03:01:41.867Z"
-        },
-        "2027-01-02": {
-          "priceMin": 30,
-          "priceMax": 32,
-          "available": 14441,
-          "total": 15000,
-          "level": "HIGH",
-          "checkedAt": "2027-01-01T03:01:41.867Z"
+          "checkedAt": "2027-01-02T03:01:38.872Z"
         },
         "2027-01-03": {
           "priceMin": 30,
           "priceMax": 32,
-          "available": 14681,
+          "available": 14562,
           "total": 15000,
           "level": "HIGH",
-          "checkedAt": "2027-01-01T03:01:41.867Z"
+          "checkedAt": "2027-01-02T03:01:38.872Z"
         },
         "2027-01-04": {
           "priceMin": 30,
           "priceMax": 32,
-          "available": 14591,
+          "available": 14454,
           "total": 15000,
           "level": "HIGH",
-          "checkedAt": "2027-01-01T03:01:41.867Z"
+          "checkedAt": "2027-01-02T03:01:38.872Z"
         },
         "2027-01-05": {
           "priceMin": 30,
           "priceMax": 32,
-          "available": 14750,
+          "available": 14699,
           "total": 15000,
           "level": "HIGH",
-          "checkedAt": "2027-01-01T03:01:41.867Z"
+          "checkedAt": "2027-01-02T03:01:38.872Z"
         },
         "2027-01-06": {
           "priceMin": 27,
           "priceMax": 29,
-          "available": 14885,
+          "available": 14855,
           "total": 15000,
           "level": "HIGH",
-          "checkedAt": "2027-01-01T03:01:41.867Z"
+          "checkedAt": "2027-01-02T03:01:38.872Z"
         }
       }
     },
@@ -101,37 +93,29 @@
       "title": "Gardaland Express",
       "eventAk": "GDL.EVN67",
       "days": {
-        "2027-01-01": {
-          "priceMin": 15,
-          "priceMax": 40,
-          "available": 909,
-          "total": 1000,
-          "level": "HIGH",
-          "checkedAt": "2027-01-01T03:02:03.325Z"
-        },
         "2027-01-02": {
           "priceMin": 15,
           "priceMax": 40,
-          "available": 939,
+          "available": 924,
           "total": 1000,
           "level": "HIGH",
-          "checkedAt": "2027-01-01T03:02:03.325Z"
+          "checkedAt": "2027-01-02T03:01:49.718Z"
         },
         "2027-01-03": {
           "priceMin": 15,
           "priceMax": 40,
-          "available": 961,
+          "available": 953,
           "total": 1000,
           "level": "HIGH",
-          "checkedAt": "2027-01-01T03:02:03.325Z"
+          "checkedAt": "2027-01-02T03:01:49.718Z"
         },
         "2027-01-04": {
           "priceMin": 15,
           "priceMax": 40,
-          "available": 963,
+          "available": 958,
           "total": 1000,
           "level": "HIGH",
-          "checkedAt": "2027-01-01T03:02:03.325Z"
+          "checkedAt": "2027-01-02T03:01:49.718Z"
         },
         "2027-01-05": {
           "priceMin": 15,
@@ -139,7 +123,7 @@
           "available": 981,
           "total": 1000,
           "level": "HIGH",
-          "checkedAt": "2027-01-01T03:02:03.325Z"
+          "checkedAt": "2027-01-02T03:01:49.718Z"
         },
         "2027-01-06": {
           "priceMin": 15,
@@ -147,7 +131,7 @@
           "available": 995,
           "total": 1000,
           "level": "HIGH",
-          "checkedAt": "2027-01-01T03:02:03.325Z"
+          "checkedAt": "2027-01-02T03:01:49.718Z"
         }
       }
     }
@@ -155,7 +139,7 @@
   "shows": {
     "SMAGIC": {
       "title": "Supermagic Elementi",
-      "checkedAt": "2027-01-01T03:02:16.045Z",
+      "checkedAt": "2027-01-02T03:02:00.990Z",
       "performances": []
     }
   }
